@@ -1,68 +1,53 @@
----
-layout: default
-title: Home
----
-
-<!-- Posts Index
-================================================== -->
-<section class="recent-posts">
-
-    <div class="section-title">
-
-        <h2><span>即時新聞</span></h2>
-
-    </div>
-
-    <div class="row listrecent">
-
-        {% for post in paginator.posts %}
-
-        {% include postbox.html %}
-
-        {% endfor %}
-
-    </div>
-
-</section>
-
-{% if page.url == "/" %}
-
-<!-- Featured
-================================================== -->
-<section class="featured-posts">
-    <div class="section-title">
-        <h2><span>AI課程推薦</span></h2>
-    </div>
-    <div class="row">
-
-    {% for post in site.posts %}
-
-        {% if post.featured == true %}
-
-            {% include featuredbox.html %}
-
-        {% endif %}
-
-    {% endfor %}
-    <!-- news -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-5336208084094672"
-     data-ad-slot="2763621440"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-
-    </div>
-</section>
-
-{% endif %}
-
-<!-- Pagination
-================================================== -->
-<div class="bottompagination">
-<div class="pointerup"><i class="fa fa-caret-up"></i></div>
-<span class="navigation" role="navigation">
-    {% include pagination.html %}
-</span>
-</div>
-
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="追蹤 AI 技術、研究與開源生態的最新動態。">
+  <title>AI Signal — 掌握 AI 的下一個訊號</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://js.puter.com/v2/"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-icon">✳</span> AI SIGNAL <span class="brand-tag">INTELLIGENCE BRIEF</span></a>
+      <span class="live"><span></span> 持續追蹤中</span>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow"><span class="spark">✳</span> YOUR AI RADAR <span class="line"></span> 每六小時更新</div>
+          <h1>看見下一個<br><em>AI 訊號。</em></h1>
+          <p>從研究突破、開源生態到科技巨頭動態，<br class="desktop">把值得關注的 AI 趨勢，收進同一個視野。</p>
+          <a class="hero-link" href="#feed">探索最新動態 <span>↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="core">✳</div><div class="orbit-label label-one">RESEARCH <b>↗</b></div><div class="orbit-label label-two">OPEN SOURCE <b>↗</b></div><div class="orbit-label label-three">AI MODELS <b>↗</b></div>
+        </div>
+      </section>
+      <section class="stats" aria-label="資料概覽">
+        <div><small>訊號總數</small><strong id="article-count">—</strong><span>篇最新動態</span></div>
+        <div><small>追蹤來源</small><strong id="source-count">—</strong><span>個公開來源</span></div>
+        <div><small>最近更新</small><strong class="updated" id="updated">載入中</strong><span>台北時間</span></div>
+        <div class="stats-note">THE SIGNAL<br><span>NOT THE NOISE.</span></div>
+      </section>
+      <section class="analysis-panel" aria-labelledby="analysis-heading">
+        <div class="analysis-heading"><div class="ai-icon">✦</div><div><div class="eyebrow">POWERED BY PUTER.JS</div><h2 id="analysis-heading">AI 趨勢解讀</h2><p>讓 AI 從目前篩選的動態中，整理值得關注的技術方向。</p></div></div>
+        <button id="analyze" type="button">✦ &nbsp;產生 AI 趨勢分析 <span>↗</span></button>
+        <p class="disclaimer">點擊後將把目前顯示的公開資訊傳送至 Puter 及其模型服務商。可能需要登入，並使用您的 Puter 額度或產生費用。AI 內容請自行查證。</p>
+        <div id="analysis-result" class="analysis-result" aria-live="polite" hidden></div>
+      </section>
+      <section class="feed" id="feed">
+        <div class="section-head"><div><div class="eyebrow">THE LATEST SIGNALS <span class="line"></span></div><h2>最新動態<span class="accent">.</span></h2><p>精選來自全球 AI 生態的第一手消息。</p></div><span class="feed-label">CURATED FOR THE CURIOUS ↘</span></div>
+        <div class="controls"><div id="filters" class="filters" aria-label="來源篩選"></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜尋關鍵字..." aria-label="搜尋動態"></label></div>
+        <div id="source-status" class="source-status" aria-live="polite"></div>
+        <div id="articles" class="articles" aria-live="polite"><p class="empty">正在載入最新動態…</p></div>
+      </section>
+    </main>
+    <footer><span><b>✳ AI SIGNAL</b> &nbsp; / &nbsp; KEEP YOUR CURIOSITY ON.</span><span>資料來自公開來源 · 請以原文為準</span></footer>
+  </div>
+</body>
+</html>
