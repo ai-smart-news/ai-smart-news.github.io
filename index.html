@@ -6,7 +6,6 @@
   <meta name="description" content="追蹤 AI 技術、研究與開源生態的最新動態。">
   <title>AI Signal — 掌握 AI 的下一個訊號</title>
   <link rel="stylesheet" href="style.css">
-  <script defer src="https://js.puter.com/v2/"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -35,10 +34,10 @@
         <div class="stats-note">THE SIGNAL<br><span>NOT THE NOISE.</span></div>
       </section>
       <section class="analysis-panel" aria-labelledby="analysis-heading">
-        <div class="analysis-heading"><div class="ai-icon">✦</div><div><div class="eyebrow">POWERED BY PUTER.JS</div><h2 id="analysis-heading">AI 趨勢解讀</h2><p>讓 AI 從目前篩選的動態中，整理值得關注的技術方向。</p></div></div>
-        <button id="analyze" type="button">✦ &nbsp;產生 AI 趨勢分析 <span>↗</span></button>
-        <p class="disclaimer">點擊後將把目前顯示的公開資訊傳送至 Puter 及其模型服務商。可能需要登入，並使用您的 Puter 額度或產生費用。AI 內容請自行查證。</p>
-        <div id="analysis-result" class="analysis-result" aria-live="polite" hidden></div>
+        <div class="analysis-heading"><div class="ai-icon">✦</div><div><div class="eyebrow">POWERED BY NVIDIA NIM</div><h2 id="analysis-heading">AI 趨勢解讀</h2><p>由 GLM-5.3-Flash 定時整理最新動態，不受下方篩選條件影響。</p></div></div>
+        <p class="disclaimer">分析由 GitHub Actions 將公開文章資訊傳送至 NVIDIA 產生；內容可能不準確，請參考下方原始資料自行查證。</p>
+        <div id="analysis-result" class="analysis-result" aria-live="polite">正在載入分析…</div>
+        <div id="analysis-sources" class="analysis-sources"></div>
       </section>
       <section class="feed" id="feed">
         <div class="section-head"><div><div class="eyebrow">THE LATEST SIGNALS <span class="line"></span></div><h2>最新動態<span class="accent">.</span></h2><p>精選來自全球 AI 生態的第一手消息。</p></div><span class="feed-label">CURATED FOR THE CURIOUS ↘</span></div>
