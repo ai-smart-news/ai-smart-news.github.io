@@ -163,5 +163,6 @@
       "summary": "arXiv:2612.04831v1 Announce Type: new Abstract: Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference cost",
       "url": "https://arxiv.org/abs/2612.04831"
     }
-  ]
+  ],
+  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
 }
