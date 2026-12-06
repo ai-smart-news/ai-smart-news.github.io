@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T20:29:28.686156+00:00",
+  "updated": "2026-12-06T20:30:41.106114+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢分析\n\n**1. 後量子密碼學遷移成為產業共識**\n[1] OpenAI 與 Anthropic 指出部分線上密碼學存在弱點，[15] 更顯示 Amazon、Apple、Google、Microsoft 等九家大型業者共同支持加快採用 NIST 後量子標準。跨公司聯合聲明顯示此議題已從研究轉向實際部署，屬高可信度趨勢。\n\n**2. 端側與邊緣 AI 模型快速發展**\n[4] Qwen 4 主打裝置端智慧，[10] VisionPsy2 推進次 1B 參數的裝置端視覺語言模型，[3] Ash 則針對邊緣物理 AI。多篇文章指向模型小型化與在地化部署的方向，但此三篇摘要內容空白，細節與效能證據不足，僅能由標題推斷方向。\n\n**3. AI 同時成為資安工具與資安風險**\n[7] Intuit 與 OpenAI 合作 NightFalcon 自動化資安調查，[18] GoDaddy 以 Daybreak 加速程式碼審查與漏洞分類；另一方面 [13] GitHub 指出 AI 產生更多程式碼時，安全判斷仍需人工把關。顯示 AI 在資安上扮演攻防兩面的角色。\n\n**4. 代理式 AI 滲透企業與政府流程**\n[2] 加州政府取得 ChatGPT Enterprise 優惠，[16] Salesforce 工作流程整合進 ChatGPT，[19] Momentic 以代理進行自適應軟體測試，[20] dots 擴及消費者。代理從聊天助手轉為跨應用執行任務的趨勢明顯。\n\n**5. 對齊與評測方法論受到重視**\n[8] OpenAI 說明靜態評測、訓練部署監控與對抗性稽核的對齊量測方式，並坦承各方法有其極限；[14] EVA-Bench 多語言化提醒英文分數的局限。\n\n## 限制說明\n\n- [3][4][6][10][14][17] 摘要空白，僅能依標題推測，不宜過度解讀。\n- [5][9][12][18][19] 為廠商自述客戶案例（如「3 個月工作 2 天完成」），缺乏獨立驗證，可能有宣傳偏誤。\n- 本分析僅基於標題與摘要，未取得原文全文證據。",
+  "content": "## 趨勢分析\n\n**1. 後量子密碼學遷移加速**\nOpenAI 與 Anthropic 指出部分現行線上密碼學存在弱點，並支持加速採用 NIST 後量子標準 [1]；其後 Amazon、Apple、Google、Microsoft 等九家業者共同聲明支持美國加快採用該標準 [15]。技術影響是網際網路加密基礎設施將面臨大規模替換壓力。限制：資料僅稱「部分密碼學有弱點」，未說明具體演算法、弱點細節或時間表。\n\n**2. 端側與小型模型興起**\n多篇報告指向裝置端 AI：Qwen 4 強調裝置上的前沿智慧 [4]、Ash 為邊緣端物理 AI 模型 [3]、VisionPsy2 推進次 1B 參數的裝置端 VLM [10]、Molmo 3 為開源視覺語言模型加入 3D 理解 [6]。影響是推論本地化、降低延遲與雲端依賴。限制：這些 Hugging Face 文章摘要為空，具體架構與效能證據不足，無法深入評估。\n\n**3. AI 深入資安實務**\nIntuit 與 OpenAI 合作 NightFalcon 自動化資安調查與修復指引 [7]；GoDaddy 以 Daybreak 加速程式碼審查與漏洞分類 [18]。同時 GitHub 提醒：AI 產出更多程式碼時，安全仍需人類判斷，需結合靜態與 AI 分析 [13]。顯示資安自動化與新風險並存。\n\n**4. 代理式 AI 進入企業與政府流程**\n加州政府以優惠價取得 ChatGPT Enterprise [2]；Sierra 用 Codex 建內部 AI 平台 [5]；Salesforce 工作流程整合進 ChatGPT 與 dots [16]；dots 推向全球 Plus 用戶 [20]；Momentic 以 GPT 模型做自適應軟體測試 [19]。顯示 AI 代理正嵌入跨部門日常營運。\n\n**5. 評測與對齊方法論的進展與侷限**\nOpenAI 說明以靜態評測、訓練與部署監控、對抗性稽核衡量對齊，並坦承各方法皆有不足 [8]；EVA-Bench 多語言化顯示英文分數無法代表全面能力 [14]。產業正重視量化衡量，但方法學限制仍明確存在。\n\n**整體評估**：趨勢 2、4 證據較充分；趨勢 1 缺乏技術細節，趨勢 2 部分來源無摘要，引用時應保守解讀。",
   "articles": [
     {
       "number": 1,
@@ -163,6 +163,5 @@
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
