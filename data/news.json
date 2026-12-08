@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:09:51.483613+00:00",
+  "updated": "2026-12-08T01:59:23.576361+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -28,6 +28,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "published": "2026-12-07T16:54:29+00:00",
+      "source": "GitHub"
+    },
     {
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
       "url": "https://arxiv.org/abs/2612.06323",
@@ -237,6 +244,13 @@
       "summary": "arXiv:2612.06780v1 Announce Type: new Abstract: Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple sequence alignments (MSAs). In this work, we reformulate protein conformation prediction as a combin",
       "published": "2026-12-07T05:00:00+00:00",
       "source": "arXiv"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "summary": "",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Hugging Face"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -547,16 +561,16 @@
       "source": "OpenAI"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "summary": "",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "published": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "summary": "",
       "published": "2026-11-24T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -729,13 +743,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "GitHub availability report: October 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
-      "published": "2026-11-13T00:20:16+00:00",
-      "source": "GitHub"
-    },
-    {
       "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
       "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
       "summary": "",
@@ -801,13 +808,6 @@
     {
       "title": "Pay for Hugging Face Hub with your Google Cloud Account",
       "url": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "summary": "",
-      "published": "2026-11-10T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Decision Models in Hugging Face",
-      "url": "https://huggingface.co/blog/decision",
       "summary": "",
       "published": "2026-11-10T00:00:00+00:00",
       "source": "Hugging Face"

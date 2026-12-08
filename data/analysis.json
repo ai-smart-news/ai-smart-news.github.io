@@ -1,168 +1,167 @@
 {
-  "updated": "2026-12-06T20:30:41.106114+00:00",
+  "updated": "2026-12-08T02:00:28.378985+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢分析\n\n**1. 後量子密碼學遷移加速**\nOpenAI 與 Anthropic 指出部分現行線上密碼學存在弱點，並支持加速採用 NIST 後量子標準 [1]；其後 Amazon、Apple、Google、Microsoft 等九家業者共同聲明支持美國加快採用該標準 [15]。技術影響是網際網路加密基礎設施將面臨大規模替換壓力。限制：資料僅稱「部分密碼學有弱點」，未說明具體演算法、弱點細節或時間表。\n\n**2. 端側與小型模型興起**\n多篇報告指向裝置端 AI：Qwen 4 強調裝置上的前沿智慧 [4]、Ash 為邊緣端物理 AI 模型 [3]、VisionPsy2 推進次 1B 參數的裝置端 VLM [10]、Molmo 3 為開源視覺語言模型加入 3D 理解 [6]。影響是推論本地化、降低延遲與雲端依賴。限制：這些 Hugging Face 文章摘要為空，具體架構與效能證據不足，無法深入評估。\n\n**3. AI 深入資安實務**\nIntuit 與 OpenAI 合作 NightFalcon 自動化資安調查與修復指引 [7]；GoDaddy 以 Daybreak 加速程式碼審查與漏洞分類 [18]。同時 GitHub 提醒：AI 產出更多程式碼時，安全仍需人類判斷，需結合靜態與 AI 分析 [13]。顯示資安自動化與新風險並存。\n\n**4. 代理式 AI 進入企業與政府流程**\n加州政府以優惠價取得 ChatGPT Enterprise [2]；Sierra 用 Codex 建內部 AI 平台 [5]；Salesforce 工作流程整合進 ChatGPT 與 dots [16]；dots 推向全球 Plus 用戶 [20]；Momentic 以 GPT 模型做自適應軟體測試 [19]。顯示 AI 代理正嵌入跨部門日常營運。\n\n**5. 評測與對齊方法論的進展與侷限**\nOpenAI 說明以靜態評測、訓練與部署監控、對抗性稽核衡量對齊，並坦承各方法皆有不足 [8]；EVA-Bench 多語言化顯示英文分數無法代表全面能力 [14]。產業正重視量化衡量，但方法學限制仍明確存在。\n\n**整體評估**：趨勢 2、4 證據較充分；趨勢 1 缺乏技術細節，趨勢 2 部分來源無摘要，引用時應保守解讀。",
+  "content": "## AI 技術趨勢分析\n\n**趨勢一：代理自我改進與工作流自動優化**\n[4] 提出 SWO，自動診斷代理失敗根因並修改工作流元件；[11] 的 HARNESS-SHIFT 在分布偏移下修訂決策規則；[12] 以多代理聚類執行軌跡實現無標籤提示優化。影響：降低人工檢查與反覆評估成本。限制：[11] 指出通過相同回歸測試的修改，在分布偏移下仍可能導出不同決策，自我修改的正確性難以保證。\n\n**趨勢二：編碼代理競爭轉向成本與自動路由**\n[1] Copilot Fusion 為每輪任務自動選擇模型、工作流與推理強度，宣稱排名第一且成本僅三分之一。影響：代理路由與成本最佳化成為產品差異化重點。限制：該排名來自 GitHub 自家部落格，摘要未附評測方法細節，存在供應商偏差，可信度需獨立查證。\n\n**趨勢三：LLM 自主決策與推理可靠性仍有明確邊界**\n[3] 以經典影響圖測試四家供應商七個模型，發現正確性取決於計算發生的位置，狹義單步上下文推理表現有限；[17] 以西洋棋顯示推理過程與最終答案可能不一致；[10] 指出線上 LLM 評審缺乏部署前校準資料時難以控制錯誤率。影響：推動誤差控制級聯與可靠性訓練方法。限制：高風險自主決策仍需外部驗證機制。\n\n**趨勢四：記憶與個人化是長期互動的瓶頸**\n[2] 顯示個人化代理難以從生活事件等隱含訊號完成偏好更新；[8] 指出現有方法將聯想記憶組織與細粒度證據存取解耦，跨時間距離的關聯存取仍具挑戰。影響：催生海馬體—新皮質啟發的稀疏—稠密記憶架構。限制：摘要未提供量化成效數據。\n\n**趨勢五：評測可審計性與治理需求上升**\n[16] 在 EU AI Act 脈絡下檢視評測分數隱藏的資訊，強調審查者須能判斷數字實際測量內容。影響：推動可審計證據的文件化要求。限制：僅以政治問卷單一場景驗證，泛化性未知。\n\n**補充**：臨床（[15][19]）與支付（[18]）等領域應用亦在發展，但摘要證據不足以歸納為獨立趨勢。",
   "articles": [
     {
       "number": 1,
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "source": "OpenAI",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "source": "GitHub",
+      "published": "2026-12-07T16:54:29+00:00",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
     },
     {
       "number": 2,
-      "title": "Expanding AI access for California’s public servants",
-      "source": "OpenAI",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property o",
+      "url": "https://arxiv.org/abs/2612.06323"
     },
     {
       "number": 3,
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "source": "Hugging Face",
-      "published": "2026-12-04T15:30:06+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step t",
+      "url": "https://arxiv.org/abs/2612.06327"
     },
     {
       "number": 4,
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qwen4"
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prom",
+      "url": "https://arxiv.org/abs/2612.06334"
     },
     {
       "number": 5,
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      "title": "OwnPI: Your Own Principal Investigator",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scie",
+      "url": "https://arxiv.org/abs/2612.06341"
     },
     {
       "number": 6,
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "source": "Hugging Face",
-      "published": "2026-12-03T15:55:32+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the ma",
+      "url": "https://arxiv.org/abs/2612.06345"
     },
     {
       "number": 7,
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in",
+      "url": "https://arxiv.org/abs/2612.06351"
     },
     {
       "number": 8,
-      "title": "How we measure alignment",
-      "source": "OpenAI",
-      "published": "2026-12-03T12:00:00+00:00",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment"
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence",
+      "url": "https://arxiv.org/abs/2612.06375"
     },
     {
       "number": 9,
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury"
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selec",
+      "url": "https://arxiv.org/abs/2612.06379"
     },
     {
       "number": 10,
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "source": "Hugging Face",
-      "published": "2026-12-03T05:01:31+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, w",
+      "url": "https://arxiv.org/abs/2612.06384"
     },
     {
       "number": 11,
-      "title": "The demand for frontier intelligence",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edit",
+      "url": "https://arxiv.org/abs/2612.06385"
     },
     {
       "number": 12,
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "source": "OpenAI",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems",
+      "url": "https://arxiv.org/abs/2612.06387"
     },
     {
       "number": 13,
-      "title": "How do you build securely when AI is writing more of the code?",
-      "source": "GitHub",
-      "published": "2026-12-02T18:30:34+00:00",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating",
+      "url": "https://arxiv.org/abs/2612.06435"
     },
     {
       "number": 14,
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "source": "Hugging Face",
-      "published": "2026-12-02T15:06:47+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assig",
+      "url": "https://arxiv.org/abs/2612.06477"
     },
     {
       "number": 15,
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "source": "OpenAI",
-      "published": "2026-12-02T08:00:00+00:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extens",
+      "url": "https://arxiv.org/abs/2612.06494"
     },
     {
       "number": 16,
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "source": "OpenAI",
-      "published": "2026-12-02T01:05:00+00:00",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-",
+      "url": "https://arxiv.org/abs/2612.06496"
     },
     {
       "number": 17,
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "source": "Hugging Face",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/voice-code-bench"
+      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistencies can mislead humans or weaker models that rely on explanations to learn from or verify a model's ",
+      "url": "https://arxiv.org/abs/2612.06546"
     },
     {
       "number": 18,
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy"
+      "title": "Foundation Modeling for Payment Intelligence",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Re",
+      "url": "https://arxiv.org/abs/2612.06555"
     },
     {
       "number": 19,
-      "title": "Momentic builds software tests that adapt as products change",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic"
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06564v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific",
+      "url": "https://arxiv.org/abs/2612.06564"
     },
     {
       "number": 20,
-      "title": "Bringing dots to more people in ChatGPT",
-      "source": "OpenAI",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "source": "arXiv",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per",
+      "url": "https://arxiv.org/abs/2612.06650"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
