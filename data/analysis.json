@@ -1,168 +1,167 @@
 {
-  "updated": "2026-12-08T02:00:28.378985+00:00",
+  "updated": "2026-12-09T11:23:32.579246+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## AI 技術趨勢分析\n\n**趨勢一：代理自我改進與工作流自動優化**\n[4] 提出 SWO，自動診斷代理失敗根因並修改工作流元件；[11] 的 HARNESS-SHIFT 在分布偏移下修訂決策規則；[12] 以多代理聚類執行軌跡實現無標籤提示優化。影響：降低人工檢查與反覆評估成本。限制：[11] 指出通過相同回歸測試的修改，在分布偏移下仍可能導出不同決策，自我修改的正確性難以保證。\n\n**趨勢二：編碼代理競爭轉向成本與自動路由**\n[1] Copilot Fusion 為每輪任務自動選擇模型、工作流與推理強度，宣稱排名第一且成本僅三分之一。影響：代理路由與成本最佳化成為產品差異化重點。限制：該排名來自 GitHub 自家部落格，摘要未附評測方法細節，存在供應商偏差，可信度需獨立查證。\n\n**趨勢三：LLM 自主決策與推理可靠性仍有明確邊界**\n[3] 以經典影響圖測試四家供應商七個模型，發現正確性取決於計算發生的位置，狹義單步上下文推理表現有限；[17] 以西洋棋顯示推理過程與最終答案可能不一致；[10] 指出線上 LLM 評審缺乏部署前校準資料時難以控制錯誤率。影響：推動誤差控制級聯與可靠性訓練方法。限制：高風險自主決策仍需外部驗證機制。\n\n**趨勢四：記憶與個人化是長期互動的瓶頸**\n[2] 顯示個人化代理難以從生活事件等隱含訊號完成偏好更新；[8] 指出現有方法將聯想記憶組織與細粒度證據存取解耦，跨時間距離的關聯存取仍具挑戰。影響：催生海馬體—新皮質啟發的稀疏—稠密記憶架構。限制：摘要未提供量化成效數據。\n\n**趨勢五：評測可審計性與治理需求上升**\n[16] 在 EU AI Act 脈絡下檢視評測分數隱藏的資訊，強調審查者須能判斷數字實際測量內容。影響：推動可審計證據的文件化要求。限制：僅以政治問卷單一場景驗證，泛化性未知。\n\n**補充**：臨床（[15][19]）與支付（[18]）等領域應用亦在發展，但摘要證據不足以歸納為獨立趨勢。",
+  "content": "## 趨勢分析\n\n**一、LLM 代理從對話介面邁向高風險營運決策**\nLLM 正進入運輸 [19]、電力巡檢 [3]、水網狀態估計 [9]、房貸審核 [12] 等領域，重心由人機介面轉向營運決策支援 [19]。影響是能將偵測結果連結元件資訊與工程風險 [3]；但摘要僅指出安全、延遲與治理需求隨階段改變 [19]，未提供量化證據，且傳統語言指標無法評估臨床安全 [1]。\n\n**二、LLM 代理投入硬體設計與形式驗證**\n代理可從 RTL 推斷設計語義，將 IC3 卡關的證明缺口分解為輔助性質以引導搜尋 [4]，亦嘗試改寫 FSM 以收斂時序 [2]。但 [2] 自述為僅六次運行的探索性研究，證據規模小，結論不宜過度推廣。\n\n**三、安全防護走向輕量監督與統計閘門**\n監督架構可學習釋放、修訂或升級模型決策以降低嚴重失敗 [5]；有報告稱 0.8B 小模型在安全護欄上勝過 70B–671B 模型 [6]，但該文為 working preprint 且摘要僅載「初步」結果，證據不足。遞迴自我改進則需不可變的統計邊界以防多重檢定膨脹與代理獎勵駭入 [7]。\n\n**四、評估方法學革新**\n數千個基準多衡量「建構」而非明確標準，難以支撐能力與風險主張 [15]；新方法包括無標註、無閾值的階層式能力診斷 [17]、以內部表徵預測幻覺 [14]，以及反事實校驗接觸型世界模型 [13]。\n\n**五、代理學習的根本限制仍待解決**\n離線 RL 僅憑觀測日誌無法辨識行動的因果效應 [18]；對 38 位從業者的調查顯示獎勵設計仍以人工為主，錯誤規格化獎勵會誘導不良行為 [11]。此為代理可信部署的核心瓶頸。\n\n**結論**：代理應用快速擴張至關鍵基礎設施，但多數研究仍屬探索性或初步階段，安全機制與評估標準的成熟度落後於能力宣稱。",
   "articles": [
     {
       "number": 1,
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "source": "GitHub",
-      "published": "2026-12-07T16:54:29+00:00",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "source": "arXiv",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the ",
+      "url": "https://arxiv.org/abs/2612.11759"
     },
     {
       "number": 2,
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property o",
-      "url": "https://arxiv.org/abs/2612.06323"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent po",
+      "url": "https://arxiv.org/abs/2612.11765"
     },
     {
       "number": 3,
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step t",
-      "url": "https://arxiv.org/abs/2612.06327"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware mul",
+      "url": "https://arxiv.org/abs/2612.11766"
     },
     {
       "number": 4,
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prom",
-      "url": "https://arxiv.org/abs/2612.06334"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 ",
+      "url": "https://arxiv.org/abs/2612.11771"
     },
     {
       "number": 5,
-      "title": "OwnPI: Your Own Principal Investigator",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scie",
-      "url": "https://arxiv.org/abs/2612.06341"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model to reduce severe failures while preserving successfu",
+      "url": "https://arxiv.org/abs/2612.11820"
     },
     {
       "number": 6,
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the ma",
-      "url": "https://arxiv.org/abs/2612.06345"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report pre",
+      "url": "https://arxiv.org/abs/2612.11826"
     },
     {
       "number": 7,
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in",
-      "url": "https://arxiv.org/abs/2612.06351"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward ha",
+      "url": "https://arxiv.org/abs/2612.11856"
     },
     {
       "number": 8,
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence",
-      "url": "https://arxiv.org/abs/2612.06375"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerlin",
+      "url": "https://arxiv.org/abs/2612.11870"
     },
     {
       "number": 9,
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selec",
-      "url": "https://arxiv.org/abs/2612.06379"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11929v1 Announce Type: new Abstract: Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging, especially with dynamic conditions such as leakages, bursts, and demand uncertainties. Sparse sensors are usually ",
+      "url": "https://arxiv.org/abs/2612.11929"
     },
     {
       "number": 10,
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, w",
-      "url": "https://arxiv.org/abs/2612.06384"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs are installed, removing an earlier one becomes ill-defined: later updates were computed from weights that ",
+      "url": "https://arxiv.org/abs/2612.11933"
     },
     {
       "number": 11,
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "title": "Debugging Tools for Reward Misalignment",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edit",
-      "url": "https://arxiv.org/abs/2612.06385"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11961v1 Announce Type: new Abstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that fully captures a designer's true objectives is difficult. In a survey of 38 RL practitioners, we find that reward design remains largely manual: responde",
+      "url": "https://arxiv.org/abs/2612.11961"
     },
     {
       "number": 12,
-      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems",
-      "url": "https://arxiv.org/abs/2612.06387"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11965v1 Announce Type: new Abstract: Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a synthetic benchmark of 150 cases across FHA, VA, USDA,",
+      "url": "https://arxiv.org/abs/2612.11965"
     },
     {
       "number": 13,
-      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating",
-      "url": "https://arxiv.org/abs/2612.06435"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11970v1 Announce Type: new Abstract: A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one observed touch and two replays of the same target action. Sharing or redrawing the local friction field a",
+      "url": "https://arxiv.org/abs/2612.11970"
     },
     {
       "number": 14,
-      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assig",
-      "url": "https://arxiv.org/abs/2612.06477"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11983v1 Announce Type: new Abstract: Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing l",
+      "url": "https://arxiv.org/abs/2612.11983"
     },
     {
       "number": 15,
-      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extens",
-      "url": "https://arxiv.org/abs/2612.06494"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11986v1 Announce Type: new Abstract: Thousands of benchmarks are used to evaluate AI systems and support consequential claims about capabilities and risks. Yet these capabilities and risks are often constructs (i.e., abstract concepts inferred from observable evidence), rather than well-specified criteria (i.e., explicit standards agains",
+      "url": "https://arxiv.org/abs/2612.11986"
     },
     {
       "number": 16,
-      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-",
-      "url": "https://arxiv.org/abs/2612.06496"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12003v1 Announce Type: new Abstract: Biology is organized at nested spatial scales, from molecules to cells to multicellular neighborhoods. Imaging-based spatial transcriptomics (iST) captures all these scales in a single experiment, measuring up to billions of transcripts, each with its gene identity and sub-micrometer position. Existin",
+      "url": "https://arxiv.org/abs/2612.12003"
     },
     {
       "number": 17,
-      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistencies can mislead humans or weaker models that rely on explanations to learn from or verify a model's ",
-      "url": "https://arxiv.org/abs/2612.06546"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12011v1 Announce Type: new Abstract: We propose Hierarchical Capability Diagnosis (HCD), a novel exploration strategy for diagnosing the visual question answering (VQA) capabilities of multimodal large language models (MLLMs). Given an image and a target MLLM, and with no labeled data, practitioners need to know which questions a target ",
+      "url": "https://arxiv.org/abs/2612.12011"
     },
     {
       "number": 18,
-      "title": "Foundation Modeling for Payment Intelligence",
+      "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Re",
-      "url": "https://arxiv.org/abs/2612.06555"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12016v1 Announce Type: new Abstract: When an agent acts, we normally take it to be doing something to the world rather than observing it. Reinforcement learning inherits this way of speaking and routinely reads the transition kernel \\(P(s'\\mid s,a)\\) as a description of what the action produces. This reading is harmless when it is stipul",
+      "url": "https://arxiv.org/abs/2612.12016"
     },
     {
       "number": 19,
-      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06564v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific",
-      "url": "https://arxiv.org/abs/2612.06564"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12036v1 Announce Type: new Abstract: Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversati",
+      "url": "https://arxiv.org/abs/2612.12036"
     },
     {
       "number": 20,
-      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
       "source": "arXiv",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per",
-      "url": "https://arxiv.org/abs/2612.06650"
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12051v1 Announce Type: new Abstract: Symbolic regression aims to discover mathematical equations from data. While numerous search strategies exist, none is best on every task. Prior attempts to combine strategies rely on rigid, statically configured pipelines. Conversely, recent LLM approaches predominantly generate equations directly. T",
+      "url": "https://arxiv.org/abs/2612.12051"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
