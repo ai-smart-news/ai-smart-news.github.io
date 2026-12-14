@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:35:00.025474+00:00",
+  "updated": "2026-12-14T14:04:16.001410+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -23,11 +23,221 @@
     },
     {
       "name": "arXiv",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
     }
   ],
   "articles": [
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last The",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable ar",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a do",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-con",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In thi",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled tr",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects g",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretat",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "When Should Agents Build Reusable Tools?",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncer",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than t",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.17521",
+      "summary": "arXiv:2612.17521v1 Announce Type: new Abstract: Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown that justices' questions and vocal pitch carry information about their votes, but that evidence comes from a single court, relies on hand-built measure",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "summary": "arXiv:2612.17588v1 Announce Type: new Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evalua",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+      "url": "https://arxiv.org/abs/2612.17594",
+      "summary": "arXiv:2612.17594v1 Announce Type: new Abstract: Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into needle and course counts, chooses stitch structures and settings, and revises the program after each knitted sample. Research on machine k",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "url": "https://arxiv.org/abs/2612.17637",
+      "summary": "arXiv:2612.17637v1 Announce Type: new Abstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+      "url": "https://arxiv.org/abs/2612.17669",
+      "summary": "arXiv:2612.17669v1 Announce Type: new Abstract: Purpose: To demonstrate how out-of-distribution (OOD) detection can be used in clinical practice to identify patients who differ from those represented in the development of the ADFICE_IT fall prediction model and for whom the model may provide unreliable predictions, supporting safer clinical decisio",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+      "url": "https://arxiv.org/abs/2612.17689",
+      "summary": "arXiv:2612.17689v1 Announce Type: new Abstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB)",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.17732",
+      "summary": "arXiv:2612.17732v1 Announce Type: new Abstract: Recent research in Procedural Content Generation via Reinforcement Learning (PCGRL) has increasingly adopted natural-language instructions as a flexible and scalable conditioning modality for controllable game content generation. A key step toward more generalizable PCGRL is to develop policies that r",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "url": "https://arxiv.org/abs/2612.17741",
+      "summary": "arXiv:2612.17741v1 Announce Type: new Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions.",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+      "url": "https://arxiv.org/abs/2612.17751",
+      "summary": "arXiv:2612.17751v1 Announce Type: new Abstract: Scientific publications in materials science rely extensively on compound figures composed of diverse sub-figure panels to communicate experimental data. Automated classification of these individual panels into a structured, domain-specific taxonomy is a foundational prerequisite for downstream schola",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+      "url": "https://arxiv.org/abs/2612.17756",
+      "summary": "arXiv:2612.17756v1 Announce Type: new Abstract: Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We introduce SpectraNet, a multimodal resource containing 241,194 experimen",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "CALM: Construct Alignment in Language Models",
+      "url": "https://arxiv.org/abs/2612.17769",
+      "summary": "arXiv:2612.17769v1 Announce Type: new Abstract: Evaluation of large language models (LLMs) and vision-language models (VLMs) relies on the assumption that evaluation measures the constructs they claim to assess. Yet, whether these measurements are construct-aligned remains largely un- explored, which may lead to incorrect assumption about model cap",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
+      "url": "https://arxiv.org/abs/2612.17797",
+      "summary": "arXiv:2612.17797v1 Announce Type: new Abstract: Misogynistic memes convey harm through the interplay of image and text, and whether a meme is perceived as misogynistic depends on the cultural background of the viewer. The ICMI 2026 CC-MMD Grand Challenge evaluates this setting on Tamil, Malayalam, Chinese, and English memes annotated from Indian, C",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799",
+      "summary": "arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or traj",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "url": "https://arxiv.org/abs/2612.17801",
+      "summary": "arXiv:2612.17801v1 Announce Type: new Abstract: As AI systems progress from solving researcher-specified problems toward autonomous scientific inquiry, a fundamental challenge emerges: what should an AI scientist choose to work on? More autonomous systems must decide not only how to pursue problems, but which to pursue, what prior knowledge to buil",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17804",
+      "summary": "arXiv:2612.17804v1 Announce Type: new Abstract: Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; industry surveys report aggregate",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.17813",
+      "summary": "arXiv:2612.17813v1 Announce Type: new Abstract: Each task occupies its own region of weight space. A low-rank adapter searches for that region within a subspace of updates. A subspace fixed before training or a frozen output side can miss the region, while a freely learned output subspace (LoRA-FA) costs $nr$ numbers per layer. We formalize the que",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
+      "url": "https://arxiv.org/abs/2612.17814",
+      "summary": "arXiv:2612.17814v1 Announce Type: new Abstract: Emergency evacuations are increasingly difficult to manage due to dynamic hazards, dense urban transportation networks, and complex human behavior, which limit the effectiveness of traditional static evacuation plans. Rapid changes in road conditions, congestion, and population movement require evacua",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
+      "url": "https://arxiv.org/abs/2612.17823",
+      "summary": "arXiv:2612.17823v1 Announce Type: new Abstract: Weight-Space Programming (WSP) is a new method in which a large language model (LLM) reads the weights of a trained network and edits them directly, without gradients or a training loop. This study applies WSP to the input representation of text classifiers. The test case is the identification of sile",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Policy-Governed Progressive Autonomy for Vision Agents",
+      "url": "https://arxiv.org/abs/2612.17843",
+      "summary": "arXiv:2612.17843v1 Announce Type: new Abstract: A vision model's confidence does not establish whether its proposed actions should execute without human review. We study a governance lifecycle that qualifies an action class using prospective human-validated evidence, gates authority on explicit approval, checks each proposal at runtime, and revokes",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction",
+      "url": "https://arxiv.org/abs/2612.17853",
+      "summary": "arXiv:2612.17853v1 Announce Type: new Abstract: Conformal prediction for document information extraction is typically evaluated at the token or representative-token level. We show that such proxy-level guarantees can hide failures at the level of complete fields consumed by downstream applications: on SROIE, a LayoutLMv3-Large tagger achieves nomin",
+      "published": "2026-12-14T05:00:00+00:00",
+      "source": "arXiv"
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
