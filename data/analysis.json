@@ -1,10 +1,34 @@
 {
-  "updated": "2026-12-17T05:52:17.875173+00:00",
+  "updated": "2026-12-17T22:06:20.450076+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢與影響分析\n\n**趨勢一：遞迴自我改進（RSI）成為代理系統主軸**\n[1] 將自我改進規劃器應用於圖推理，以子圖分割應對規模與拓撲複雜度；[4] 自動生成評分規則，降低專家撰寫 rubric 的高昂成本；[7] 進一步處理工業批次資料流中雜訊回饋下的持續自我改進。顯示研究正從人工工程轉向代理依回饋自行修訂配置。\n\n**趨勢二：代理式 AI 端到端進入科學與工程流程**\n[5] AIDE 自主完成可拉伸電子的結構逆向設計；[6] 以自然語言驅動 TCAD 元件優化，降低腳本與除錯負擔；[11] 將代理用於 Alpha 因子研究；[19] 實驗室代理已能操作設備並決定下一步量測。\n\n**趨勢三：可靠性、校準與對齊成為關鍵瓶頸**\n[2] 指出臨床預測代理多只評估鑑別力，預測機率是否反映絕對風險的校準度被忽略；[18] 發現科學代理即使流程無誤，方法選擇不當仍會導致嚴重錯誤結果；[19] 強調代理須辨識量測失敗，否則自主性帶來風險。\n\n**趨勢四：降低專業門檻與代理基礎設施**\n[17] 讓缺乏 ML 專業的領域專家也能微調 LLM；[20] 以 LLM 從 MIP 模型恢復全域約束，減少對組合優化專業的依賴；[8] 提出提示快取為記憶與技能之外的第三類代理脈絡，控制長期執行的輸入成本。\n\n## 限制與證據不足之處\n\n- 資料僅含摘要，各方法的實驗規模、量化成效與可比性無法確認。\n- [3] 明言數學能力與教育任務表現的關係「仍不清楚」，結論未定。\n- [13] 布林語言模型能否以下一詞預測引導訓練，尚屬開放問題。\n- [16] 質疑後訓練是否為 PDDL 規劃進步的主因，摘要未提供定論。\n- [11] 標題主張「grounding 優於演化」，但摘要未呈現完整消融證據，強度待查。",
+  "content": "## 趨勢、技術影響與限制分析\n\n**趨勢一：代理式 AI 深入專業科學與工程領域**\n多篇文章顯示自主代理正被應用於軟性電子的逆向結構設計 [8]、TCAD 半導體元件優化 [9]、量化投資的 alpha 因子研究 [14]、法律條文檢索 [15]，並協助缺乏 ML 專業的領域專家進行模型微調 [20]。技術影響：降低專業工作流程的門檻，將自然語言驅動的自動化帶入高門檻領域。\n\n**趨勢二：遞迴自我改進（RSI）成為新方向**\n[4] 提出遞迴自我改進的圖推理規劃器，處理圖規模與拓撲複雜度帶來的挑戰；[10] 探討在工業系統中以帶雜訊回饋進行滾動驗證的持續自我改進；[7] 建構自我改進的評分準則代理，降低專家撰寫評估標準的成本。影響：減少人工工程介入，但改進品質高度依賴回饋訊號的可靠性。\n\n**趨勢三：校準、驗證與可解釋性受到重視**\n[5] 指出臨床預測代理除區辨力外，校準（預測機率是否如實反映絕對風險）同樣關鍵；[17] 從結構相似的程式碼學習潛在規格，彌補規格缺失；[18] 審計歸因圖何時能還原模型的輸入交互作用。影響：高風險場景的部署更強調機率可信度與可審計性。\n\n**趨勢四：長時運行代理的情境與成本管理**\n[11] 提出提示快取是繼記憶（知道什麼）與技能（如何運作）之外的第三類代理情境，用於控制長期運行的輸入成本；[2] 的 Granite Switch 以切換機制輔助前沿模型，同樣反映效率導向的設計思維。\n\n**趨勢五：多模態能力與社會層面治理**\n[1] 為 Molmo 3 在 vLLM 中加入分割與免文字指向能力，擴展視覺語言模型的互動方式；[3] 為 OpenAI 選後報告，說明防範 AI 濫用與保護選舉系統的努力。\n\n**限制與證據不足之處**\n所提供資料多為截斷的論文摘要，未包含完整實驗結果或量化數據，因此無法評估各方法的實際成效與比較優劣。[3] 僅有簡短摘要，缺乏報告細節，難以深入評論其治理措施的有效性。[13]（野火預測）、[16]（布林語言模型）、[19]（PDDL 規劃）等主題因資訊有限，未納入趨勢歸納，以免過度推論。",
   "articles": [
     {
       "number": 1,
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face",
+      "published": "2026-12-17T19:24:18+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "number": 2,
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face",
+      "published": "2026-12-17T17:52:43+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "number": 3,
+      "title": "Global post-election report",
+      "source": "OpenAI",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "number": 4,
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -12,7 +36,7 @@
       "url": "https://arxiv.org/abs/2612.25152"
     },
     {
-      "number": 2,
+      "number": 5,
       "title": "Calibrating Agentic LLMs for Clinical Prediction",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -20,7 +44,7 @@
       "url": "https://arxiv.org/abs/2612.25160"
     },
     {
-      "number": 3,
+      "number": 6,
       "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -28,7 +52,7 @@
       "url": "https://arxiv.org/abs/2612.25177"
     },
     {
-      "number": 4,
+      "number": 7,
       "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -36,7 +60,7 @@
       "url": "https://arxiv.org/abs/2612.25198"
     },
     {
-      "number": 5,
+      "number": 8,
       "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -44,7 +68,7 @@
       "url": "https://arxiv.org/abs/2612.25217"
     },
     {
-      "number": 6,
+      "number": 9,
       "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -52,7 +76,7 @@
       "url": "https://arxiv.org/abs/2612.25247"
     },
     {
-      "number": 7,
+      "number": 10,
       "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -60,7 +84,7 @@
       "url": "https://arxiv.org/abs/2612.25282"
     },
     {
-      "number": 8,
+      "number": 11,
       "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -68,7 +92,7 @@
       "url": "https://arxiv.org/abs/2612.25352"
     },
     {
-      "number": 9,
+      "number": 12,
       "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -76,7 +100,7 @@
       "url": "https://arxiv.org/abs/2612.25357"
     },
     {
-      "number": 10,
+      "number": 13,
       "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -84,7 +108,7 @@
       "url": "https://arxiv.org/abs/2612.25373"
     },
     {
-      "number": 11,
+      "number": 14,
       "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -92,7 +116,7 @@
       "url": "https://arxiv.org/abs/2612.25399"
     },
     {
-      "number": 12,
+      "number": 15,
       "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -100,7 +124,7 @@
       "url": "https://arxiv.org/abs/2612.25402"
     },
     {
-      "number": 13,
+      "number": 16,
       "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -108,7 +132,7 @@
       "url": "https://arxiv.org/abs/2612.25444"
     },
     {
-      "number": 14,
+      "number": 17,
       "title": "Learning Latent Specifications from Structural Peers",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -116,7 +140,7 @@
       "url": "https://arxiv.org/abs/2612.25449"
     },
     {
-      "number": 15,
+      "number": 18,
       "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -124,7 +148,7 @@
       "url": "https://arxiv.org/abs/2612.25463"
     },
     {
-      "number": 16,
+      "number": 19,
       "title": "Can LLMs Plan Without PDDL Post-Training?",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
@@ -132,37 +156,12 @@
       "url": "https://arxiv.org/abs/2612.25471"
     },
     {
-      "number": 17,
+      "number": 20,
       "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
       "source": "arXiv",
       "published": "2026-12-17T05:00:00+00:00",
       "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate",
       "url": "https://arxiv.org/abs/2612.25603"
-    },
-    {
-      "number": 18,
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25625v1 Announce Type: new Abstract: Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We ",
-      "url": "https://arxiv.org/abs/2612.25625"
-    },
-    {
-      "number": 19,
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25628v1 Announce Type: new Abstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent countin",
-      "url": "https://arxiv.org/abs/2612.25628"
-    },
-    {
-      "number": 20,
-      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25630v1 Announce Type: new Abstract: Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in ",
-      "url": "https://arxiv.org/abs/2612.25630"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }

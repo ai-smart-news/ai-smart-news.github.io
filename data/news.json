@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:03:09.914330+00:00",
+  "updated": "2026-12-17T22:04:49.875554+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -28,6 +28,27 @@
     }
   ],
   "articles": [
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "published": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "published": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI"
+    },
     {
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "url": "https://arxiv.org/abs/2612.25152",
@@ -239,6 +260,20 @@
       "source": "arXiv"
     },
     {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "summary": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
+    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -414,16 +449,16 @@
       "source": "OpenAI"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "published": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI"
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "published": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -482,13 +517,6 @@
       "summary": "",
       "published": "2026-12-10T17:06:40+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "summary": "",
-      "published": "2026-12-10T15:05:52+00:00",
-      "source": "Hugging Face"
     },
     {
       "title": "Investing in San Francisco",
@@ -694,13 +722,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published": "2026-12-03T12:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
       "title": "How do you build securely when AI is writing more of the code?",
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
@@ -785,20 +806,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "summary": "",
-      "published": "2026-11-26T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "summary": "",
-      "published": "2026-11-25T00:00:00+00:00",
-      "source": "Hugging Face"
-    },
-    {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
@@ -811,13 +818,6 @@
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "published": "2026-11-23T16:59:40+00:00",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "summary": "",
-      "published": "2026-11-23T00:00:00+00:00",
-      "source": "Hugging Face"
     },
     {
       "title": "Introducing Gemini 4 Neon",
