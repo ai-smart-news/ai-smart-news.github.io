@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:51:45.538584+00:00",
+  "updated": "2026-12-17T13:03:09.914330+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -239,6 +239,13 @@
       "source": "arXiv"
     },
     {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI"
+    },
+    {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "summary": "",
@@ -302,16 +309,16 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "published": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI"
     },
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "published": "2026-12-15T18:00:00+00:00",
       "source": "OpenAI"
     },
@@ -407,9 +414,9 @@
       "source": "OpenAI"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "published": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -421,9 +428,9 @@
       "source": "OpenAI"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "published": "2026-12-14T00:00:00+00:00",
       "source": "OpenAI"
     },
@@ -684,13 +691,6 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "published": "2026-12-04T00:00:00+00:00",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "published": "2026-12-03T14:00:00+00:00",
       "source": "OpenAI"
     },
     {
