@@ -1,10 +1,98 @@
 {
-  "updated": "2026-12-17T22:06:20.450076+00:00",
+  "updated": "2026-12-19T21:18:53.462000+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢、技術影響與限制分析\n\n**趨勢一：代理式 AI 深入專業科學與工程領域**\n多篇文章顯示自主代理正被應用於軟性電子的逆向結構設計 [8]、TCAD 半導體元件優化 [9]、量化投資的 alpha 因子研究 [14]、法律條文檢索 [15]，並協助缺乏 ML 專業的領域專家進行模型微調 [20]。技術影響：降低專業工作流程的門檻，將自然語言驅動的自動化帶入高門檻領域。\n\n**趨勢二：遞迴自我改進（RSI）成為新方向**\n[4] 提出遞迴自我改進的圖推理規劃器，處理圖規模與拓撲複雜度帶來的挑戰；[10] 探討在工業系統中以帶雜訊回饋進行滾動驗證的持續自我改進；[7] 建構自我改進的評分準則代理，降低專家撰寫評估標準的成本。影響：減少人工工程介入，但改進品質高度依賴回饋訊號的可靠性。\n\n**趨勢三：校準、驗證與可解釋性受到重視**\n[5] 指出臨床預測代理除區辨力外，校準（預測機率是否如實反映絕對風險）同樣關鍵；[17] 從結構相似的程式碼學習潛在規格，彌補規格缺失；[18] 審計歸因圖何時能還原模型的輸入交互作用。影響：高風險場景的部署更強調機率可信度與可審計性。\n\n**趨勢四：長時運行代理的情境與成本管理**\n[11] 提出提示快取是繼記憶（知道什麼）與技能（如何運作）之外的第三類代理情境，用於控制長期運行的輸入成本；[2] 的 Granite Switch 以切換機制輔助前沿模型，同樣反映效率導向的設計思維。\n\n**趨勢五：多模態能力與社會層面治理**\n[1] 為 Molmo 3 在 vLLM 中加入分割與免文字指向能力，擴展視覺語言模型的互動方式；[3] 為 OpenAI 選後報告，說明防範 AI 濫用與保護選舉系統的努力。\n\n**限制與證據不足之處**\n所提供資料多為截斷的論文摘要，未包含完整實驗結果或量化數據，因此無法評估各方法的實際成效與比較優劣。[3] 僅有簡短摘要，缺乏報告細節，難以深入評論其治理措施的有效性。[13]（野火預測）、[16]（布林語言模型）、[19]（PDDL 規劃）等主題因資訊有限，未納入趨勢歸納，以免過度推論。",
+  "content": "## 趨勢分析\n\n**一、即時全雙工多模態互動成為主流**\nOpenAI 推出 GPT-Live-1.2 支援全雙工視訊，可邊看邊聽邊回應 [4]；Google DeepMind 亦發布 Gemini Live 與 Duplex 追求自然對話 [18]；ChatGPT 另以伺服器端編譯器與原生渲染器打造 Intelligent UI [3]。技術影響：互動從輪流式轉向並行即時，考驗延遲與串流架構。\n\n**二、代理式 AI 的監督與治理機制受重視**\nOpenAI 量化研究者對 Codex 實驗設計決策的辨識率，以衡量人類監督程度 [2]；選後報告檢視防範 AI 濫用與保護選舉 [14]；Gemini Titanium 聚焦前沿網路防禦 [20]。影響：可審計性與監督指標成為代理部署的前置條件。\n\n**三、評估驅動的開發流程**\nGitHub 提供以 evals 改進 Copilot 技能的指南 [19]，並說明 Copilot Fusion 的模型選擇與成本可控性 [11]；另有文章系統性盤點 AI 評估生態系 [15]。影響：evals 從研究工具轉為工程實務標配。\n\n**四、程式碼 AI 追求效率與安全**\nQodo 以 GPT-5.6 使審查提速 1.5 倍、token 減少 50%，GPT-6 提升可行動 bug 發現率 20% [8]；單一 LoRA 介面卡支援多推理層級的代理編碼 [6]；GitHub 開放自訂 CodeQL 查詢強化掃描 [1]。影響：成本與精準度並重，安全掃描更可客製。\n\n**五、專用硬體與模組化模型**\nOpenAI 模型於 Etched 晶片上，28 小時內將 Kimi-K3 核心優化至估計效能上限的 97% [10]；Granite Switch 以小型模型增強前沿模型 [13]；SmolSwarm 探討自蒸餾協作 [16]。影響：推論成本與專業分工成為架構重點。\n\n## 限制說明\n\n多篇文章（[5][6][12][13][15][16][18][20]）摘要為空，細節證據不足，僅能依標題推斷；各量化數據（如 [8][10]）僅見於廠商自述摘要，缺乏獨立驗證，可能有宣傳偏誤，引用時應審慎。",
   "articles": [
     {
       "number": 1,
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "source": "GitHub",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+    },
+    {
+      "number": 2,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "number": 3,
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "number": 4,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "number": 5,
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "Hugging Face",
+      "published": "2026-12-18T05:00:13+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "number": 6,
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "number": 7,
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "number": 8,
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "number": 9,
+      "title": "Market beyond your means",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
+    {
+      "number": 10,
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "number": 11,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "source": "GitHub",
+      "published": "2026-12-17T23:34:10+00:00",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    },
+    {
+      "number": 12,
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "source": "Hugging Face",
       "published": "2026-12-17T19:24:18+00:00",
@@ -12,7 +100,7 @@
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
-      "number": 2,
+      "number": 13,
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "source": "Hugging Face",
       "published": "2026-12-17T17:52:43+00:00",
@@ -20,7 +108,7 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     },
     {
-      "number": 3,
+      "number": 14,
       "title": "Global post-election report",
       "source": "OpenAI",
       "published": "2026-12-17T17:00:00+00:00",
@@ -28,141 +116,52 @@
       "url": "https://openai.com/index/global-post-election-report"
     },
     {
-      "number": 4,
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning",
-      "url": "https://arxiv.org/abs/2612.25152"
-    },
-    {
-      "number": 5,
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical ris",
-      "url": "https://arxiv.org/abs/2612.25160"
-    },
-    {
-      "number": 6,
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math abili",
-      "url": "https://arxiv.org/abs/2612.25177"
-    },
-    {
-      "number": 7,
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and diffi",
-      "url": "https://arxiv.org/abs/2612.25198"
-    },
-    {
-      "number": 8,
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-ag",
-      "url": "https://arxiv.org/abs/2612.25217"
-    },
-    {
-      "number": 9,
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, t",
-      "url": "https://arxiv.org/abs/2612.25247"
-    },
-    {
-      "number": 10,
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing ",
-      "url": "https://arxiv.org/abs/2612.25282"
-    },
-    {
-      "number": 11,
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input",
-      "url": "https://arxiv.org/abs/2612.25352"
-    },
-    {
-      "number": 12,
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engi",
-      "url": "https://arxiv.org/abs/2612.25357"
-    },
-    {
-      "number": 13,
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25373v1 Announce Type: new Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildfire risk. While process-based simulators (such as BurnP3/BurnP3+) are widely used for long-term hazard assessment, they are not designed to forecast i",
-      "url": "https://arxiv.org/abs/2612.25373"
-    },
-    {
-      "number": 14,
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic",
-      "url": "https://arxiv.org/abs/2612.25399"
-    },
-    {
       "number": 15,
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25402v1 Announce Type: new Abstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between",
-      "url": "https://arxiv.org/abs/2612.25402"
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
     },
     {
       "number": 16,
-      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25444v1 Announce Type: new Abstract: Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead requires choosing the input wires and truth table of each gate while earlier layers are also changing. We ask whether next-token prediction can guide ",
-      "url": "https://arxiv.org/abs/2612.25444"
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/smolswarm"
     },
     {
       "number": 17,
-      "title": "Learning Latent Specifications from Structural Peers",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25449v1 Announce Type: new Abstract: Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of their intended behavior. General properties such as memory safety rule out important classes of errors without ",
-      "url": "https://arxiv.org/abs/2612.25449"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "number": 18,
-      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25463v1 Announce Type: new Abstract: When do feature attributions reveal which inputs a predictor uses together? Under a common product distribution for background and evaluation, the connected components of the positive covariance graph of exact marginal Shapley values identify the finest additive partition. Yet two predictors can have ",
-      "url": "https://arxiv.org/abs/2612.25463"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
       "number": 19,
-      "title": "Can LLMs Plan Without PDDL Post-Training?",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25471v1 Announce Type: new Abstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stage of their training. P",
-      "url": "https://arxiv.org/abs/2612.25471"
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "source": "GitHub",
+      "published": "2026-12-16T17:31:44+00:00",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
     },
     {
       "number": 20,
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "source": "arXiv",
-      "published": "2026-12-17T05:00:00+00:00",
-      "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate",
-      "url": "https://arxiv.org/abs/2612.25603"
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
