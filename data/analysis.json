@@ -1,168 +1,167 @@
 {
-  "updated": "2026-12-20T21:39:03.960194+00:00",
+  "updated": "2026-12-22T00:36:31.346633+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢分析（依據所提供文章）\n\n**1. AI 編碼工具走向可自訂、可評測與成本可控**\nGitHub 開放自訂 CodeQL 查詢以強化程式碼掃描 [1]，並以 evals 改善 Copilot 技能 [11][19]。Qodo 案例宣稱 GPT-5.6 使審查加速 1.5 倍、token 減少 50%，GPT-6 提升有效 bug 發現率 20% [8]；Qwen4 以單一 LoRA 適配器支援多推理層級的代理編碼 [6]。\n限制：效益數字為廠商自述，摘要未提供測試方法與樣本，難以獨立驗證。\n\n**2. 即時全雙工多模態互動成為競爭焦點**\nGPT-Live-1.2 將全雙工視訊導入 ChatGPT 與 API，可邊看邊聽邊回應 [4]；Google 同期推出 Gemini Live 與 Live Duplex [18]。ChatGPT 的 Intelligent UI 以新回應格式、伺服器端編譯器與平台原生渲染器動態產生介面 [3]。\n限制：摘要未揭露延遲、硬體需求與準確率等關鍵指標。\n\n**3. 人類監督與安全評測制度化**\nOpenAI 量化研究者能否辨識 Codex 的實驗設計決策，以衡量代理式研究的監督程度 [2]；選舉報告說明防範 AI 濫用 [14]；Gemini Titanium 聚焦前沿網路防禦 [20]；另有文章剖析 AI 評測生態的專業性與開放性 [15]。\n限制：多為廠商自行發布，缺乏第三方稽核證據。\n\n**4. 專用模型與推理效率優化**\nGranite Switch 以小型模型增強前沿模型 [13]；在 Etched 晶片上 28 小時建成 Kimi-K3 kernel，達估計效能上限 97% [10]；Nemotron 顯示提示語言影響阿拉伯語 ASR 表現 [5]；Molmo 3 在 vLLM 新增分割與免文字指向能力 [12]。\n限制：[5][12][13] 摘要為空，技術細節證據不足。\n\n**5. 中小企業工作流自動化普及**\n財富管理公司以 ChatGPT 與 Codex 自動化文書並自建工具 [7]；PerfectTed 借此擴展全球營運 [17]；Marketing 外掛將客戶研究轉為簡報、郵件、廣告與影片 [9]。\n限制：客戶故事屬宣傳性質，無量化對照組。\n\n**整體限制**：資料僅含標題與摘要，多篇文章摘要缺失，且全部來自廠商官方，可能存在宣傳偏誤，結論僅供方向性參考。",
+  "content": "## AI 技術趨勢分析\n\n**1. 端側與邊緣 AI 推理加速**\nLiquidAI 透過 DFlash2 草稿模型讓 LFM3 在筆電與手機上最高提速 4.5 倍 [1]；NVIDIA 亦展示在 Jetson Orin Nano 上以自然語言驅動機器人代理 [3]。顯示推論最佳化與代理控制正快速下沉至消費級硬體。限制：文章未提供具體延遲、功耗與模型品質數據，實際效益難以驗證。\n\n**2. LLM 結合形式驗證的科學發現**\nGPT-Ada 協助物理學家建模加速宇宙與標準模型 [6]；另有研究以多模型探索搭配 Lean 4.37 機器驗證（2,032 條定理）[10]，以及 LLM 生成混合整數規劃的切割平面並經形式驗證 [20]。趨勢是「神經符號」工作流：LLM 提出假設、形式系統把關正確性。限制：摘要未說明發現的獨立可重現性與專家審查結果。\n\n**3. 代理式 AI 的安全與治理挑戰**\n電腦操作代理能完成 API 未暴露的工作流，但以使用者權限讀取不可信內容，安全問題成核心 [9]；研究亦檢驗「把關 LLM」是否應讀取代理的解釋，避免相關性失效 [18]。GitHub 員工已將 Copilot 技能融入日常工作 [4]。限制：文章多為初步或預註冊測試，缺乏大規模部署證據。\n\n**4. 測試時運算的效率化**\n機率引導推理（PGR）以中間機率彈性調度運算 [17]；「失憶式編排」在小型 token 預算下進行多模型數學發現 [19]；RLVR 數學推理的低秩更新能否跨模型遷移亦被探討 [16]。共同方向是降低推理成本。限制：各方法的效果範圍與任務適用性尚待更廣泛驗證。\n\n**5. 模擬與泛化的根本限制**\n以行為誘導 persona 模擬使用者時，可能符合歷史卻在新情境預測失準 [8]；LLM 自我認知指標部分隨規模變化、部分取決於模型家族 [11]；fMRI 基礎模型多在被動感知下訓練，轉移到即時對話仍具挑戰 [12][13]。整體而言，泛化能力仍是跨領域共同瓶頸。",
   "articles": [
     {
       "number": 1,
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "source": "GitHub",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face",
+      "published": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     },
     {
       "number": 2,
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
+      "title": "Highlights from Git 2.98",
+      "source": "GitHub",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
     },
     {
       "number": 3,
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "published": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
     },
     {
       "number": 4,
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "source": "GitHub",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
     },
     {
       "number": 5,
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face",
-      "published": "2026-12-18T05:00:13+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager"
     },
     {
       "number": 6,
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "source": "Hugging Face",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "number": 7,
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "title": "The next generation of game development",
       "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development"
     },
     {
       "number": 8,
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo"
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the",
+      "url": "https://arxiv.org/abs/2612.29581"
     },
     {
       "number": 9,
-      "title": "Market beyond your means",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means"
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it ",
+      "url": "https://arxiv.org/abs/2612.29645"
     },
     {
       "number": 10,
-      "title": "From better models to faster inference with Etched",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched"
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs",
+      "url": "https://arxiv.org/abs/2612.29654"
     },
     {
       "number": 11,
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "source": "GitHub",
-      "published": "2026-12-17T23:34:10+00:00",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embe",
+      "url": "https://arxiv.org/abs/2612.29685"
     },
     {
       "number": 12,
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "source": "Hugging Face",
-      "published": "2026-12-17T19:24:18+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional c",
+      "url": "https://arxiv.org/abs/2612.29693"
     },
     {
       "number": 13,
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source": "Hugging Face",
-      "published": "2026-12-17T17:52:43+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapti",
+      "url": "https://arxiv.org/abs/2612.29697"
     },
     {
       "number": 14,
-      "title": "Global post-election report",
-      "source": "OpenAI",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report"
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints. Across 500 seeded simulatio",
+      "url": "https://arxiv.org/abs/2612.29698"
     },
     {
       "number": 15,
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "source": "Hugging Face",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-conditioned firmness-prediction workflow that combin",
+      "url": "https://arxiv.org/abs/2612.29743"
     },
     {
       "number": 16,
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "source": "Hugging Face",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/smolswarm"
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises a natural question: can we extract these updates ",
+      "url": "https://arxiv.org/abs/2612.29747"
     },
     {
       "number": 17,
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "source": "OpenAI",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "url": "https://openai.com/business/customer-stories/perfectted"
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: A",
+      "url": "https://arxiv.org/abs/2612.29759"
     },
     {
       "number": 18,
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "Google DeepMind",
-      "published": "2026-12-16T20:03:38+00:00",
-      "summary": "",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations ",
+      "url": "https://arxiv.org/abs/2612.29776"
     },
     {
       "number": 19,
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "source": "GitHub",
-      "published": "2026-12-16T17:31:44+00:00",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 1",
+      "url": "https://arxiv.org/abs/2612.29781"
     },
     {
       "number": 20,
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "source": "Google DeepMind",
-      "published": "2026-12-16T16:00:35+00:00",
-      "summary": "",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "source": "arXiv",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "arXiv:2612.29783v1 Announce Type: new Abstract: Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic",
+      "url": "https://arxiv.org/abs/2612.29783"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
