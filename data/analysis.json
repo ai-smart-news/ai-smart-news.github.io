@@ -163,5 +163,6 @@
       "summary": "arXiv:2612.29783v1 Announce Type: new Abstract: Cutting planes are an important component of modern mixed integer programming solvers. However, developing a new cut family traditionally requires substantial effort from optimisation experts to prove its validity and design an effective separation algorithm. In this paper, we develop a Neuro-Symbolic",
       "url": "https://arxiv.org/abs/2612.29783"
     }
-  ]
+  ],
+  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
 }
