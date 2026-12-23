@@ -163,5 +163,6 @@
       "summary": "arXiv:2612.31743v1 Announce Type: new Abstract: The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preferenc",
       "url": "https://arxiv.org/abs/2612.31743"
     }
-  ]
+  ],
+  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
 }
