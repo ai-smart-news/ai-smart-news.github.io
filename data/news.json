@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:59:51.559038+00:00",
+  "updated": "2026-12-23T13:48:18.780005+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -23,11 +23,221 @@
     },
     {
       "name": "arXiv",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
     }
   ],
   "articles": [
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591",
+      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that m",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/abs/2612.35695",
+      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 Gi",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical prop",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "summary": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness ",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an ag",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.35735",
+      "summary": "arXiv:2612.35735v1 Announce Type: new Abstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteris",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.35740",
+      "summary": "arXiv:2612.35740v1 Announce Type: new Abstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit f",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.35756",
+      "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attenti",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+      "url": "https://arxiv.org/abs/2612.35766",
+      "summary": "arXiv:2612.35766v1 Announce Type: new Abstract: Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language. Language models for several Indonesian regional languages already hold this kn",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.35807",
+      "summary": "arXiv:2612.35807v1 Announce Type: new Abstract: How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated o",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "FlipPy: Pythonic Probabilistic Programming",
+      "url": "https://arxiv.org/abs/2612.35808",
+      "summary": "arXiv:2612.35808v1 Announce Type: new Abstract: Probabilistic programming languages provide a user-friendly interface for specifying complex probabilistic models and inference algorithms over those models. Within psychology and cognitive science, probabilistic programming languages have been used to formally characterize human concept learning, soc",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.35823",
+      "summary": "arXiv:2612.35823v1 Announce Type: new Abstract: Brain graph learning provides a powerful framework for studying psychiatric disorders by modeling interactions among brain regions. However, existing approaches often treat brain regions as homogeneous nodes and overlook their distinct structural identities when selecting relational inductive biases. ",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "url": "https://arxiv.org/abs/2612.35844",
+      "summary": "arXiv:2612.35844v1 Announce Type: new Abstract: Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through interaction with an environm",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Arrow Flow Matching for Reaction Mechanisms",
+      "url": "https://arxiv.org/abs/2612.35855",
+      "summary": "arXiv:2612.35855v1 Announce Type: new Abstract: Chemists explain a reaction by drawing arrows. Each arrow moves one pair of valence electrons, and an elementary step made of such arrows creates no atom and no electron. We propose a generative model of these arrows. Its state is an integer bond--electron matrix, and its dynamics is a Markov chain tr",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+      "url": "https://arxiv.org/abs/2612.35870",
+      "summary": "arXiv:2612.35870v1 Announce Type: new Abstract: Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside ",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "url": "https://arxiv.org/abs/2612.35873",
+      "summary": "arXiv:2612.35873v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability, is measured by testing whether models can follow constraints on the form of their reasoning (e.g., wri",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.35874",
+      "summary": "arXiv:2612.35874v1 Announce Type: new Abstract: Probabilistic forecasting in hierarchical settings requires generating distributions over future trajectories that satisfy strict aggregation constraints while capturing complex uncertainty. We propose Hierarchical Conditional Flow Matching (HCFM), an end-to-end framework in which future trajectories ",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "url": "https://arxiv.org/abs/2612.35887",
+      "summary": "arXiv:2612.35887v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for recursive self-improvement, in which they generate and implement research ideas intended to advance their own capabilities. With finite compute, researchers must decide which ideas to pursue before their outcomes are known. This judgment reflects ",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+      "url": "https://arxiv.org/abs/2612.35901",
+      "summary": "arXiv:2612.35901v1 Announce Type: new Abstract: Multimodal lifelong navigation requires an agent to find successive targets in the same environment by reusing historical observations alongside the current observation. These observations provide spatial-semantic context that can guide search even when the target is not visible. However, retrieving o",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+      "url": "https://arxiv.org/abs/2612.35957",
+      "summary": "arXiv:2612.35957v1 Announce Type: new Abstract: Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. T",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
+      "url": "https://arxiv.org/abs/2612.35964",
+      "summary": "arXiv:2612.35964v1 Announce Type: new Abstract: Pretrained representations of people can support personalization by encoding stable individual characteristics. When an agent uses such a representation to act, its errors can affect the person it represents. We ask which decisions a pretrained human representation influences, whether those effects al",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Skill Modulates Coaching Language in Embodied Motor Learning",
+      "url": "https://arxiv.org/abs/2612.35977",
+      "summary": "arXiv:2612.35977v1 Announce Type: new Abstract: Effective coaching requires instruction to be tailored to each student's skill level. While prior work has shown the importance of adaptive feedback, there is little quantitative evidence showing how coaching language itself changes as a function of skill level - particularly in real-time embodied dom",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Efficient Prover-Estimator Debate",
+      "url": "https://arxiv.org/abs/2612.35987",
+      "summary": "arXiv:2612.35987v1 Announce Type: new Abstract: Prover--estimator debate replaces the search for a false step in a recursive argument with probabilistic forecasts that a prover can challenge. Existing soundness guarantees establish the existence of estimators through updates that require unavailable reference answers, with circuit-size bounds expon",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
+      "url": "https://arxiv.org/abs/2612.35995",
+      "summary": "arXiv:2612.35995v1 Announce Type: new Abstract: Safety training for tool-using language models must correct hazardous decisions while retaining useful task behavior. Trajectory-level feedback identifies unsafe episodes but leaves unclear where corrective learning should begin and what evidence should guide it. We introduce HILT (Hazard-Informed Loc",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Homotopy-Class Enumeration with Multi-Solution Jump Point Search",
+      "url": "https://arxiv.org/abs/2612.36028",
+      "summary": "arXiv:2612.36028v1 Announce Type: new Abstract: On 8-connected grids, the k shortest paths often follow the same route and differ only in move order. Homotopy classes group paths that can be deformed into one another without crossing an obstacle, so each class represents one route. Jump Point Search (JPS) prunes move-order variants while preserving",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "url": "https://arxiv.org/abs/2612.36042",
+      "summary": "arXiv:2612.36042v1 Announce Type: new Abstract: Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Graph Diffusion Generates Biological Pathways Supported by Independent Transcriptomic Evidence",
+      "url": "https://arxiv.org/abs/2612.36060",
+      "summary": "arXiv:2612.36060v1 Announce Type: new Abstract: Curated metabolic reconstructions encode established biochemical knowledge but remain incomplete. We develop a graph diffusion framework that generates biological pathway candidates by jointly modeling genes, enzymes and metabolites as well as their interaction connectivity. Using human and Escherichi",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+      "url": "https://arxiv.org/abs/2612.36067",
+      "summary": "arXiv:2612.36067v1 Announce Type: new Abstract: Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts ar",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Goal Recognition in Incomplete Domain Models: Rationality as Model Evidence",
+      "url": "https://arxiv.org/abs/2612.36082",
+      "summary": "arXiv:2612.36082v1 Announce Type: new Abstract: Goal recognition aims to infer an actor's intended goal from a sequence of observed actions. Existing approaches commonly assume a complete domain model, whereas in many real-world scenarios an observer has only partial knowledge of the environment and action dynamics. We address this setting by using",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
+      "url": "https://arxiv.org/abs/2612.36090",
+      "summary": "arXiv:2612.36090v1 Announce Type: new Abstract: Background: Large language model (LLM) counseling services usually run on one fixed prompt with no representation of where the conversation stands. Whether a server-held stage state fed back to the model changes conversations, and whether any difference follows the architecture or the model, is not kn",
+      "published": "2026-12-23T05:00:00+00:00",
+      "source": "arXiv"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
