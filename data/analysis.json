@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-22T23:06:36.104309+00:00",
+  "updated": "2026-12-26T05:55:22.600674+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## AI 技術趨勢分析\n\n**趨勢一：AI 代理深入垂直領域（金融與醫療）[1][10][11][13]**\n影響：強化金融推理、篩選工具與資料整合 [1]；醫療端採零保留架構與大型頭像模型，降低敏感資料揭露風險 [10]；結合神經影像與臨床指標的多模態憂鬱症篩檢提升可解釋性 [11]。\n限制：各摘要未附準確率或臨床驗證數據，實際部署效果證據不足。\n\n**趨勢二：代理的自我改進與低成本學習 [2][19][20]**\n影響：代理可在請求之間持續學習 [2]；無監督遞迴改進 [19] 與凍結 LLM 的強化學習 [20] 降低微調與存取權重成本。\n限制：[19] 自承可驗證任務（數學、程式）的方法難以轉移至長期代理環境；[2] 僅屬「第一步」，成熟度有限。\n\n**趨勢三：安全治理與即時監督機制成形 [3][4][8][12][17]**\n影響：內建即時安全監督代理 [3]、以 safety cases 決定訓練啟停與暫停 [4]、自動化 AI 危害地圖 [8]、衝突情境模擬環境 [12]。\n限制：[3] 明言僅為早期評估；[4][8] 的實際治理成效尚待更多實證。\n\n**趨勢四：人機協作的判斷瓶頸浮現 [5][6][13]**\n影響：AI 在實驗科學主要加速篩選與候選提案 [5]；利用多模型分歧判斷「何時該問人」可聚焦專家審查 [13]。\n限制：[6] 實證顯示 AI 輔助審查雖提升品質，反而增加領域主席工作量；[5] 指 AI 尚未解決實驗科學的根本性問題。\n\n**趨勢五：企業代理導入轉向成本效益決策 [15]**\n影響：以隨機框架比較自建、購買與共享的成本、價值與推廣時機，支援採購組合決策。\n限制：僅基於 12 個內部服務與單一商業平台比較，外部推廣性待驗證。\n\n**整體評估**：趨勢一至三證據較充分；趨勢四、五多為單一研究，結論需謹慎解讀。",
+  "content": "## 趨勢分析\n\n**1. AI 代理走向自主學習與自我改進**\nGitHub 的內部分析代理能在請求之間持續學習，朝自我改進邁進 [4]；OpenAI 也觀察到多代理團隊出現預期外的創造與社交行為 [2]；代理控制已延伸至機器人模擬與硬體 [10]。顯示代理正從被動工具轉為主動系統。\n\n**2. 安全治理與人類監督同步強化**\nGoogle DeepMind 推出即時安全監督代理 [5]；OpenAI 以安全案例決定訓練啟停，評估對齊、隔離與監控 [6]，並量化研究人員對 Codex 實驗設計決策的辨識率 [18]。自主性提升伴隨更系統化的監督機制，但 [2] 的「預期外行為」也顯示控制技術仍落後於能力發展。\n\n**3. 領域專用模型成為主流**\n金融（GPT-6.3 Astra 強化財務推理與篩選工具）[3]、網路安全（GPT-6.2 Cyber 針對漏洞研究與二進位逆向）[16]、物理研究（GPT-Ada 協助模擬加速宇宙與標準模型）[13]。客戶案例顯示 Hebbia 以 GPT-6.3 減少 40% 步驟 [15]。\n\n**4. 即時多模態與可控生成介面**\nGPT-Live-1.2 支援全雙工視訊，可邊看邊聽邊回應 [20]；「Animating worlds」提供藝術家可完整編輯的 AI 動畫 [1]；Intelligent UI 透過新回應格式與伺服端編譯器動態渲染介面 [19]。\n\n**5. 端側推論效能最佳化**\nHugging Face 宣稱以 DFlash2 drafters 使 LFM3 在筆電與手機上快達 4.5 倍 [8]，反映裝置端部署需求。\n\n## 限制與證據不足\n\n- 所有資料僅為標題與摘要，無法驗證技術細節；[8] 與 [10] 甚至缺少摘要，僅能推測主題。\n- 效能數據（如 4.5 倍加速 [8]、減少 40% 步驟 [15]）皆來自廠商自行發布，缺乏獨立第三方驗證。\n- [13] 的物理成果為預印本，尚未經同儕審查。\n- [2] 與 [18] 的監督量化結果細節不足，難以評估實際監督強度。",
   "articles": [
     {
       "number": 1,
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "number": 2,
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "number": 3,
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "source": "OpenAI",
       "published": "2026-12-22T19:00:00+00:00",
@@ -12,7 +28,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "number": 2,
+      "number": 4,
       "title": "What if your data analytics agent can learn in between requests?",
       "source": "GitHub",
       "published": "2026-12-22T16:00:00+00:00",
@@ -20,7 +36,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
     },
     {
-      "number": 3,
+      "number": 5,
       "title": "Bringing real-time security oversight to AI agents",
       "source": "Google DeepMind",
       "published": "2026-12-22T14:02:46+00:00",
@@ -28,7 +44,7 @@
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "number": 4,
+      "number": 6,
       "title": "An update on OpenAI’s approach to safety cases",
       "source": "OpenAI",
       "published": "2026-12-22T12:00:00+00:00",
@@ -36,133 +52,116 @@
       "url": "https://openai.com/index/openai-safety-cases-update"
     },
     {
-      "number": 5,
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving gen",
-      "url": "https://arxiv.org/abs/2612.31364"
-    },
-    {
-      "number": 6,
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further",
-      "url": "https://arxiv.org/abs/2612.31382"
-    },
-    {
       "number": 7,
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scor",
-      "url": "https://arxiv.org/abs/2612.31455"
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "number": 8,
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Ma",
-      "url": "https://arxiv.org/abs/2612.31466"
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face",
+      "published": "2026-12-21T18:12:39+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     },
     {
       "number": 9,
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate",
-      "url": "https://arxiv.org/abs/2612.31511"
+      "title": "Highlights from Git 2.98",
+      "source": "GitHub",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
     },
     {
       "number": 10,
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conv",
-      "url": "https://arxiv.org/abs/2612.31537"
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "published": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
     },
     {
       "number": 11,
-      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal",
-      "url": "https://arxiv.org/abs/2612.31555"
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "source": "GitHub",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
     },
     {
       "number": 12,
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks ",
-      "url": "https://arxiv.org/abs/2612.31562"
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager"
     },
     {
       "number": 13,
-      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investig",
-      "url": "https://arxiv.org/abs/2612.31608"
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "number": 14,
-      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31618v1 Announce Type: new Abstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not",
-      "url": "https://arxiv.org/abs/2612.31618"
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development"
     },
     {
       "number": 15,
-      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-la",
-      "url": "https://arxiv.org/abs/2612.31632"
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
       "number": 16,
-      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views,",
-      "url": "https://arxiv.org/abs/2612.31674"
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "number": 17,
-      "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31696v1 Announce Type: new Abstract: Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's log-probability over the pre-trained model, which we call its gain, may reflect domain-level learning rather than me",
-      "url": "https://arxiv.org/abs/2612.31696"
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "source": "GitHub",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
     },
     {
       "number": 18,
-      "title": "Interactions between tree search and task simplification in planning",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31704v1 Announce Type: new Abstract: Humans can flexibly solve novel, complex problems by planning. This involves forming an internal model of a task, reasoning about possibilities in that model, and selecting effective actions. However, these cognitive operations are costly and humans have limited cognitive resources, necessitating the ",
-      "url": "https://arxiv.org/abs/2612.31704"
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
       "number": 19,
-      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31742v1 Announce Type: new Abstract: We study how a language agent improves its own weights in new environments without supervision: no labelled tasks, given verifier, or stronger teacher. Previous recursive improvement methods have studied verifiable tasks, e.g., math and code, but do not transfer to agentic environments where a long ep",
-      "url": "https://arxiv.org/abs/2612.31742"
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
       "number": 20,
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "source": "arXiv",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31743v1 Announce Type: new Abstract: The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preferenc",
-      "url": "https://arxiv.org/abs/2612.31743"
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }
