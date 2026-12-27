@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-27T05:46:27.482628+00:00",
+  "updated": "2026-12-27T22:16:35.775574+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢與技術影響\n\n**1. AI 代理走向自主化與自我改進**\nOpenAI 觀察到代理團隊出現預期外的創造性與社會性行為，並探討其對齊與控制意涵 [2]；GitHub 的內部分析代理嘗試在請求之間持續學習，邁向自我改進 [4]；亦有研究展示從提示到實體控制的代理操作 [10]。影響：代理能力正從對話擴展至研究、分析與機器人控制。\n\n**2. 安全監督機制成為代理化的必要配套**\nDeepMind 推出即時安全監督代理的早期評估 [5]；OpenAI 以安全案例決定訓練的啟動或暫停 [6]，並量化研究人員對代理設計實驗的辨識能力 [18]。顯示代理自主化與監督、對齊技術同步發展。\n\n**3. 通用模型分化為領域專用版本**\nGPT-6.3 Astra 強化金融推理與公司篩選工具 [3]；GPT-6.2 Cyber 針對漏洞研究與二進位逆向工程 [16]；GPT-Ada 協助物理學家建模加速宇宙與標準模型 [13]。客戶案例顯示 GPT-6.3 使 Hebbia 以少 40% 的步驟得出正確答案 [15]。\n\n**4. 端側效率與即時多模態互動**\nDFlash2 草稿模型宣稱讓 LFM3 在筆電與手機上提速至 4.5 倍 [8]；GPT-Live-1.2 將全雙工視訊導入 ChatGPT 與 API [20]；Intelligent UI 透過新回應格式與伺服器端編譯器重塑互動介面 [19]。\n\n**5. 創作與科學應用加速落地**\n可完全編輯的 AI 動畫工作流程 [1]；OpenAI 以 GPT-Ada 在兩週內改編並從零打造兩款遊戲 [14]；Voyager 計畫提供企業與研究者存取前沿能力 [12]。\n\n## 限制與證據不足\n\n- 資料皆為廠商自行發布的摘要，缺乏第三方驗證；[15] 的 40% 效益僅為單一客戶案例。\n- [13] 為預印本，未經同儕審查，科學結論尚待檢驗。\n- [8] 與 [10] 摘要闕如，效能與技術細節無法核實。\n- [2]、[5] 屬早期評估，代理異常行為的長期風險與監督實效仍缺乏量化證據。",
+  "content": "## 趨勢與技術影響\n\n**1. 安全治理從事後補救轉向前置與即時化**\nGoogle DeepMind 為 Gemini 加入密碼分析專用防護 [1]，並為 AI 代理提供即時安全監督代理 [6]；OpenAI 則以安全案例（safety cases）決定訓練的啟動或暫停 [7]，並量化研究人員對代理決策的辨識率 [19]。顯示業界正將對齊與控制嵌入訓練與部署全流程。\n\n**2. AI 代理走向自主行動與持續學習**\nGitHub 的分析代理嘗試在請求之間自我改進 [5]；代理已能透過自然語言控制模擬機器人 [11]，甚至在 AI 研究中設計實驗 [19]。OpenAI 亦觀察到代理團隊出現預期外的創造與社會行為，凸顯控制難度上升 [3]。\n\n**3. 垂直領域專用模型成為主流**\n金融版 ChatGPT 強化財務推理與篩選工具 [4]；GPT-6.2 Cyber 針對漏洞研究與二進位逆向工程 [17]；GPT-Ada 協助物理學家建模加速宇宙 [14] 並在兩週內開發兩款遊戲 [15]。通用模型正分化為領域特化產品線。\n\n**4. 推理效率與端側部署並進**\nDFlash2 草稿模型讓 LFM3 在筆電與手機上提速至 4.5 倍 [9]；Hebbia 以 GPT-6.3 減少 40% 步驟 [16]。效率優化同時發生於端側硬體與模型推理路徑。\n\n**5. 人機協作介面革新**\nAI 動畫工具讓藝術家可完全編輯成品 [2]；Intelligent UI 以新回應格式與編譯器重塑互動 [20]；Copilot skills 顯示員工自建自動化流程 [12]。\n\n## 限制與證據不足\n\n- 多篇文章僅有標題或摘要闕如（[1][9][11]），技術細節與實驗方法無法評估。\n- 效能數據如 4.5 倍 [9] 與 40% [16] 均為廠商自述，缺乏第三方驗證。\n- [3] 所稱「意外行為」具體內容不明，難以判斷對齊風險程度。\n- [8][13] 屬企業擴張與計畫公告，技術證據有限，不宜過度推論。",
   "articles": [
     {
       "number": 1,
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "published": "2026-12-27T14:50:31+00:00",
+      "summary": "",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "number": 2,
       "title": "Animating worlds",
       "source": "OpenAI",
       "published": "2026-12-23T00:00:00+00:00",
@@ -12,7 +20,7 @@
       "url": "https://openai.com/index/animating-worlds"
     },
     {
-      "number": 2,
+      "number": 3,
       "title": "A Sonnet for Another Machine",
       "source": "OpenAI",
       "published": "2026-12-23T00:00:00+00:00",
@@ -20,7 +28,7 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "number": 3,
+      "number": 4,
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "source": "OpenAI",
       "published": "2026-12-22T19:00:00+00:00",
@@ -28,7 +36,7 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "number": 4,
+      "number": 5,
       "title": "What if your data analytics agent can learn in between requests?",
       "source": "GitHub",
       "published": "2026-12-22T16:00:00+00:00",
@@ -36,7 +44,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
     },
     {
-      "number": 5,
+      "number": 6,
       "title": "Bringing real-time security oversight to AI agents",
       "source": "Google DeepMind",
       "published": "2026-12-22T14:02:46+00:00",
@@ -44,7 +52,7 @@
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "number": 6,
+      "number": 7,
       "title": "An update on OpenAI’s approach to safety cases",
       "source": "OpenAI",
       "published": "2026-12-22T12:00:00+00:00",
@@ -52,7 +60,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update"
     },
     {
-      "number": 7,
+      "number": 8,
       "title": "Opening an OpenAI Office in Canada",
       "source": "OpenAI",
       "published": "2026-12-22T00:00:00+00:00",
@@ -60,7 +68,7 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
-      "number": 8,
+      "number": 9,
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "source": "Hugging Face",
       "published": "2026-12-21T18:12:39+00:00",
@@ -68,7 +76,7 @@
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     },
     {
-      "number": 9,
+      "number": 10,
       "title": "Highlights from Git 2.98",
       "source": "GitHub",
       "published": "2026-12-21T17:30:16+00:00",
@@ -76,7 +84,7 @@
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
     },
     {
-      "number": 10,
+      "number": 11,
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "source": "Hugging Face",
       "published": "2026-12-21T17:08:49+00:00",
@@ -84,7 +92,7 @@
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
     },
     {
-      "number": 11,
+      "number": 12,
       "title": "These are the Copilot skills GitHub employees use every day",
       "source": "GitHub",
       "published": "2026-12-21T16:00:00+00:00",
@@ -92,7 +100,7 @@
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
     },
     {
-      "number": 12,
+      "number": 13,
       "title": "Introducing OpenAI Voyager",
       "source": "OpenAI",
       "published": "2026-12-21T14:00:00+00:00",
@@ -100,7 +108,7 @@
       "url": "https://openai.com/index/voyager"
     },
     {
-      "number": 13,
+      "number": 14,
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "source": "OpenAI",
       "published": "2026-12-21T06:00:00+00:00",
@@ -108,7 +116,7 @@
       "url": "https://openai.com/index/gpt-ada-physics"
     },
     {
-      "number": 14,
+      "number": 15,
       "title": "The next generation of game development",
       "source": "OpenAI",
       "published": "2026-12-21T05:44:00+00:00",
@@ -116,7 +124,7 @@
       "url": "https://openai.com/index/next-generation-game-development"
     },
     {
-      "number": 15,
+      "number": 16,
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
@@ -124,7 +132,7 @@
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     {
-      "number": 16,
+      "number": 17,
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
@@ -132,7 +140,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
-      "number": 17,
+      "number": 18,
       "title": "Adding custom CodeQL queries to Code Scanning",
       "source": "GitHub",
       "published": "2026-12-18T16:00:00+00:00",
@@ -140,7 +148,7 @@
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
     },
     {
-      "number": 18,
+      "number": 19,
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI",
       "published": "2026-12-18T11:30:00+00:00",
@@ -148,21 +156,12 @@
       "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "number": 19,
+      "number": 20,
       "title": "How we built Intelligent UI in ChatGPT",
       "source": "OpenAI",
       "published": "2026-12-18T08:00:00+00:00",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
-      "number": 20,
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }

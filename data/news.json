@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:16:03.907489+00:00",
+  "updated": "2026-12-27T22:16:13.107525+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -28,6 +28,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published": "2026-12-27T14:50:31+00:00",
+      "source": "Google DeepMind"
+    },
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -519,15 +526,15 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
       "summary": "",
       "published": "2026-12-08T14:20:38+00:00",
       "source": "Google DeepMind"
     },
     {
-      "title": "Introducing Gemini Helium",
-      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "summary": "",
       "published": "2026-12-08T14:20:38+00:00",
       "source": "Google DeepMind"
@@ -719,13 +726,6 @@
       "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
       "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
       "published": "2026-10-27T16:01:38+00:00",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "published": "2026-10-22T14:30:24+00:00",
       "source": "Google DeepMind"
     }
   ]
