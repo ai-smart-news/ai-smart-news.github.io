@@ -163,5 +163,6 @@
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "url": "https://openai.com/index/how-we-built-intelligent-ui"
     }
-  ]
+  ],
+  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
 }
