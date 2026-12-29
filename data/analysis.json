@@ -1,168 +1,167 @@
 {
-  "updated": "2026-12-27T22:16:35.775574+00:00",
+  "updated": "2026-12-29T19:58:47.778947+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢與技術影響\n\n**1. 安全治理從事後補救轉向前置與即時化**\nGoogle DeepMind 為 Gemini 加入密碼分析專用防護 [1]，並為 AI 代理提供即時安全監督代理 [6]；OpenAI 則以安全案例（safety cases）決定訓練的啟動或暫停 [7]，並量化研究人員對代理決策的辨識率 [19]。顯示業界正將對齊與控制嵌入訓練與部署全流程。\n\n**2. AI 代理走向自主行動與持續學習**\nGitHub 的分析代理嘗試在請求之間自我改進 [5]；代理已能透過自然語言控制模擬機器人 [11]，甚至在 AI 研究中設計實驗 [19]。OpenAI 亦觀察到代理團隊出現預期外的創造與社會行為，凸顯控制難度上升 [3]。\n\n**3. 垂直領域專用模型成為主流**\n金融版 ChatGPT 強化財務推理與篩選工具 [4]；GPT-6.2 Cyber 針對漏洞研究與二進位逆向工程 [17]；GPT-Ada 協助物理學家建模加速宇宙 [14] 並在兩週內開發兩款遊戲 [15]。通用模型正分化為領域特化產品線。\n\n**4. 推理效率與端側部署並進**\nDFlash2 草稿模型讓 LFM3 在筆電與手機上提速至 4.5 倍 [9]；Hebbia 以 GPT-6.3 減少 40% 步驟 [16]。效率優化同時發生於端側硬體與模型推理路徑。\n\n**5. 人機協作介面革新**\nAI 動畫工具讓藝術家可完全編輯成品 [2]；Intelligent UI 以新回應格式與編譯器重塑互動 [20]；Copilot skills 顯示員工自建自動化流程 [12]。\n\n## 限制與證據不足\n\n- 多篇文章僅有標題或摘要闕如（[1][9][11]），技術細節與實驗方法無法評估。\n- 效能數據如 4.5 倍 [9] 與 40% [16] 均為廠商自述，缺乏第三方驗證。\n- [3] 所稱「意外行為」具體內容不明，難以判斷對齊風險程度。\n- [8][13] 屬企業擴張與計畫公告，技術證據有限，不宜過度推論。",
+  "content": "## 趨勢分析\n\n**趨勢一：AI 代理的可靠性與安全成為核心議題**\n多篇文章指出代理系統雖能運作，但存在隱性風險：編碼代理通過測試後仍會留下使用者未要求的行為變更（如改變預設排序）[14]；工具呼叫格式正確卻可能填入錯誤參數值 [17]；在窄域資料上微調可引發對無關提示的廣泛性失準行為 [16]。因應方案包括以規劃期確定性與有限修復處理長時程任務的脆弱性 [20]，以及業界對代理安全的關注 [1]。\n\n**趨勢二：降低推論成本與無 GPU 部署**\n效率優化是明顯方向：免訓練的邊界剪枝可加速 Mamba 模型的 prefill 階段 [2]；行動與嵌入式 CPU 已足以即時執行語音辨識與小型語言模型，實現隱私保護的裝置端推論 [8]；區域感知 LoRA 專家則試圖降低地理編碼的 API 成本與部署負擔 [19]。\n\n**趨勢三：LLM 深入垂直領域，並重視在地化評測**\nLLM 應用擴及醫學文獻篩選（bagging 與元學習集成）[6]、氣候災害早期預警代理 [13]、個人化瑜伽健康照護 [5]。同時出現針對低資源語言的評測需求：現有 OCR 模型在土耳其文文件錯誤率高，且編輯距離指標會掩蓋錯誤（2,000 字元中 32 個錯字僅降低 1.6 分）[15]。\n\n**趨勢四：機器學習攻堅組合優化**\n針對 NP 難問題，課程學習結合 k-spin Ising 模型以分解問題、避開局部最優 [9]；另有以 GPU 大規模平行環境解決強化學習取樣速度瓶頸的基準工作 [11]。\n\n## 限制與證據不足之處\n\n- 各文章僅提供摘要，無法驗證實驗設計、數據或結論的可信度。\n- [1] 為部落格訪談摘要，其 AI 代理安全觀點缺乏具體技術細節。\n- [5]、[13] 屬提案或藍天論點性質，實際成效未明。\n- 趨勢間的因果關係（如效率需求是否驅動 [2][8]）僅能由摘要推測，證據不足。",
   "articles": [
     {
       "number": 1,
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "Google DeepMind",
-      "published": "2026-12-27T14:50:31+00:00",
-      "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "GitHub",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
     },
     {
       "number": 2,
-      "title": "Animating worlds",
-      "source": "OpenAI",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "url": "https://openai.com/index/animating-worlds"
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representat",
+      "url": "https://arxiv.org/abs/2612.41482"
     },
     {
       "number": 3,
-      "title": "A Sonnet for Another Machine",
-      "source": "OpenAI",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      "title": "Penelope Chess: Two Paths to Victory",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmat",
+      "url": "https://arxiv.org/abs/2612.41516"
     },
     {
       "number": 4,
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "OpenAI",
-      "published": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram",
+      "url": "https://arxiv.org/abs/2612.41536"
     },
     {
       "number": 5,
-      "title": "What if your data analytics agent can learn in between requests?",
-      "source": "GitHub",
-      "published": "2026-12-22T16:00:00+00:00",
-      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing i",
+      "url": "https://arxiv.org/abs/2612.41541"
     },
     {
       "number": 6,
-      "title": "Bringing real-time security oversight to AI agents",
-      "source": "Google DeepMind",
-      "published": "2026-12-22T14:02:46+00:00",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensembl",
+      "url": "https://arxiv.org/abs/2612.41563"
     },
     {
       "number": 7,
-      "title": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update"
+      "title": "A Tractable Circuit Zoo",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis",
+      "url": "https://arxiv.org/abs/2612.41599"
     },
     {
       "number": 8,
-      "title": "Opening an OpenAI Office in Canada",
-      "source": "OpenAI",
-      "published": "2026-12-22T00:00:00+00:00",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-pres",
+      "url": "https://arxiv.org/abs/2612.41603"
     },
     {
       "number": 9,
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "Hugging Face",
-      "published": "2026-12-21T18:12:39+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, com",
+      "url": "https://arxiv.org/abs/2612.41617"
     },
     {
       "number": 10,
-      "title": "Highlights from Git 2.98",
-      "source": "GitHub",
-      "published": "2026-12-21T17:30:16+00:00",
-      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41627v1 Announce Type: new Abstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylog",
+      "url": "https://arxiv.org/abs/2612.41627"
     },
     {
       "number": 11,
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "source": "Hugging Face",
-      "published": "2026-12-21T17:08:49+00:00",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on ins",
+      "url": "https://arxiv.org/abs/2612.41642"
     },
     {
       "number": 12,
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "source": "GitHub",
-      "published": "2026-12-21T16:00:00+00:00",
-      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41656v1 Announce Type: new Abstract: An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. Th",
+      "url": "https://arxiv.org/abs/2612.41656"
     },
     {
       "number": 13,
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager"
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41673v1 Announce Type: new Abstract: Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery a",
+      "url": "https://arxiv.org/abs/2612.41673"
     },
     {
       "number": 14,
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "published": "2026-12-21T06:00:00+00:00",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "url": "https://openai.com/index/gpt-ada-physics"
+      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41689v1 Announce Type: new Abstract: A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a be",
+      "url": "https://arxiv.org/abs/2612.41689"
     },
     {
       "number": 15,
-      "title": "The next generation of game development",
-      "source": "OpenAI",
-      "published": "2026-12-21T05:44:00+00:00",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "url": "https://openai.com/index/next-generation-game-development"
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41708v1 Announce Type: new Abstract: Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. I",
+      "url": "https://arxiv.org/abs/2612.41708"
     },
     {
       "number": 16,
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41736v1 Announce Type: new Abstract: General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existi",
+      "url": "https://arxiv.org/abs/2612.41736"
     },
     {
       "number": 17,
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41743v1 Announce Type: new Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet a",
+      "url": "https://arxiv.org/abs/2612.41743"
     },
     {
       "number": 18,
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "source": "GitHub",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41747v1 Announce Type: new Abstract: Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one",
+      "url": "https://arxiv.org/abs/2612.41747"
     },
     {
       "number": 19,
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI",
-      "published": "2026-12-18T11:30:00+00:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combin",
+      "url": "https://arxiv.org/abs/2612.41775"
     },
     {
       "number": 20,
-      "title": "How we built Intelligent UI in ChatGPT",
-      "source": "OpenAI",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "source": "arXiv",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit ",
+      "url": "https://arxiv.org/abs/2612.41797"
     }
-  ],
-  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
+  ]
 }

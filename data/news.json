@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:06:15.103735+00:00",
+  "updated": "2026-12-29T19:57:26.818550+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -23,11 +23,228 @@
     },
     {
       "name": "arXiv",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 30
     }
   ],
   "articles": [
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "published": "2026-12-29T16:00:00+00:00",
+      "source": "GitHub"
+    },
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representat",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmat",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing i",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensembl",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "url": "https://arxiv.org/abs/2612.41599",
+      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "url": "https://arxiv.org/abs/2612.41603",
+      "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-pres",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "url": "https://arxiv.org/abs/2612.41617",
+      "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, com",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "url": "https://arxiv.org/abs/2612.41627",
+      "summary": "arXiv:2612.41627v1 Announce Type: new Abstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylog",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "url": "https://arxiv.org/abs/2612.41642",
+      "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on ins",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2612.41656",
+      "summary": "arXiv:2612.41656v1 Announce Type: new Abstract: An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. Th",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "url": "https://arxiv.org/abs/2612.41673",
+      "summary": "arXiv:2612.41673v1 Announce Type: new Abstract: Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery a",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "url": "https://arxiv.org/abs/2612.41689",
+      "summary": "arXiv:2612.41689v1 Announce Type: new Abstract: A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a be",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "url": "https://arxiv.org/abs/2612.41708",
+      "summary": "arXiv:2612.41708v1 Announce Type: new Abstract: Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. I",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "url": "https://arxiv.org/abs/2612.41736",
+      "summary": "arXiv:2612.41736v1 Announce Type: new Abstract: General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existi",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "url": "https://arxiv.org/abs/2612.41743",
+      "summary": "arXiv:2612.41743v1 Announce Type: new Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet a",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "url": "https://arxiv.org/abs/2612.41747",
+      "summary": "arXiv:2612.41747v1 Announce Type: new Abstract: Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "url": "https://arxiv.org/abs/2612.41775",
+      "summary": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combin",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "url": "https://arxiv.org/abs/2612.41797",
+      "summary": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit ",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "url": "https://arxiv.org/abs/2612.41831",
+      "summary": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, bat",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+      "url": "https://arxiv.org/abs/2612.41847",
+      "summary": "arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few form",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+      "url": "https://arxiv.org/abs/2612.41867",
+      "summary": "arXiv:2612.41867v1 Announce Type: new Abstract: Life scientists need to turn scientific questions and data into reliable analyses, but assembling specialised tools and managing computational workflows remain substantial barriers. We introduce Clotho, a scalable and evolving agentic workbench for the life sciences. To improve scientific reliability ",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+      "url": "https://arxiv.org/abs/2612.41873",
+      "summary": "arXiv:2612.41873v1 Announce Type: new Abstract: Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or intuitive judgments; and (iii) ultra-long context s",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Scaling Physical Intelligence through Verifiable Experience",
+      "url": "https://arxiv.org/abs/2612.41881",
+      "summary": "arXiv:2612.41881v1 Announce Type: new Abstract: Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address bot",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Numerical Marginal Decoding for Video Temporal Grounding",
+      "url": "https://arxiv.org/abs/2612.41914",
+      "summary": "arXiv:2612.41914v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal grounding necessitates continuous numerical timestamps, and token sequences that yield numerically close times",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+      "url": "https://arxiv.org/abs/2612.41922",
+      "summary": "arXiv:2612.41922v1 Announce Type: new Abstract: Crystalline materials underpin technological advances in numerous fields, yet discovering candidates that simultaneously satisfy multiple desired properties remains challenging. Deep generative models can learn from massive material data, but they are typically trained for a single property objective ",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+      "url": "https://arxiv.org/abs/2612.41923",
+      "summary": "arXiv:2612.41923v1 Announce Type: new Abstract: Aerial object-goal navigation requires unmanned aerial vehicles (UAVs) to autonomously locate and approach specified targets based on semantic descriptions in unknown 3D environments. Although existing methods have sought to improve goal-directed exploration, they still follow a passive perception par",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+      "url": "https://arxiv.org/abs/2612.41938",
+      "summary": "arXiv:2612.41938v1 Announce Type: new Abstract: Electrocardiography (ECG) and phonocardiography (PCG) provide complementary insights into cardiac electromechanical coupling; however, the acquisition of high-fidelity, synchronized multimodal datasets is often constrained by the susceptibility of PCG to sensor placement variability and environmental ",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+      "url": "https://arxiv.org/abs/2612.41943",
+      "summary": "arXiv:2612.41943v1 Announce Type: new Abstract: Reinforcement learning (RL) has substantially advanced the mathematical reasoning capabilities of Large Language Models (LLMs). However, how the domain composition of training data shapes target-capability amplification remains unclear. Motivated by the field-atomic perspective, we study how the sourc",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
+    {
+      "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+      "url": "https://arxiv.org/abs/2612.41954",
+      "summary": "arXiv:2612.41954v1 Announce Type: new Abstract: Multi-LLM collaboration has emerged as a promising paradigm for solving complex tasks with complementary model capabilities. Existing collaborative systems predominantly rely on text-based communication, which suffers from decoding latency, semantic loss, and growing context overhead. Recent studies h",
+      "published": "2026-12-29T05:00:00+00:00",
+      "source": "arXiv"
+    },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
@@ -482,13 +699,6 @@
       "summary": "",
       "published": "2026-12-10T09:18:08+00:00",
       "source": "Hugging Face"
-    },
-    {
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "published": "2026-12-10T01:36:41+00:00",
-      "source": "GitHub"
     },
     {
       "title": "Phonon TTS now speaks 15 languages",
