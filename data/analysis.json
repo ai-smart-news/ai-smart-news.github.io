@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-30T06:26:16.878909+00:00",
+  "updated": "2026-12-30T19:32:39.624797+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢分析\n\n**趨勢一：多代理系統（MAS）的安全與規模化成為核心議題**\n多篇論文聚焦工具使用型代理的風險：跨代理攻擊可經由訊息或共享狀態觸及權限更大的代理 [13]；交接的過時狀態會造成安全與任務完成的目標衝突 [15]；相同介面可能隱藏不同執行規則，導致計畫在部分部署環境不安全 [16]。因應方案包括關聯式資料上的防護罩 [11] 與大規模路由的準確度、延遲、成本權衡 [2]。協作範式的基準測試也開始出現 [18]。\n\n**趨勢二：LLM 可信度與驗證機制興起**\n企業場景中，LLM 評審需區分「真正成功」與「僅符合 SOP」[3]；雲端推論可能偏離客戶端設定，確定性重放被提出作為驗證手段 [9]；因果分析代理以可信度門檻決定估計是否可靠 [7]；作業研究建模系統加入可執行解驗證與 RAG [6]。\n\n**趨勢三：AI for Science 擴及分子設計與基礎設施**\n結構式藥物設計引入幾何散射損失監督去噪 [4]；SQUID 以量子力學靜電位場條件化配體生成 [20]。應用亦延伸至建築維護計畫 [5] 與廢水處理廠的時間軸工程 [17]。\n\n**趨勢四：資源效率與持續適應**\n異構資源下的多租戶 MoE 部署需兼顧能耗與延遲需求 [8]；面對資料分布演變，自演化線上資料代理處理延遲且稀疏的回饋 [19]；偏好引導甚至推論方法本身與其參數 [1]。\n\n**趨勢五：社會風險與哲學反思**\n有框架評估人類效益、資源成本與社會風險的權衡 [12]；AI 意識的「新活力論」直覺亦受到分析 [14]。\n\n## 限制說明\n\n本分析僅基於各論文摘要，缺乏方法細節、實驗規模與實證結果，無法驗證其宣稱成效。[17] 為觀點文章而非實證研究；[14] 屬哲學論證，證據性質與其他論文不同。跨論文的量化比較因資料不足而無法進行。",
+  "content": "## 2026 年 AI 技術趨勢分析\n\n**趨勢一：多代理系統進入生產環境，路由與擴展成為瓶頸**\n隨著子代理（工具、技能）數量激增，直接在提示詞或函式呼叫介面列出所有代理會因上下文長度限制與注意力退化而失效，需在準確率、延遲與成本間權衡 [3]。同時，不同協作範式各有適用情境，但現有基準可能因預設角色而產生範式偏誤，需要更中立的評測 [19]。\n\n**趨勢二：工具使用代理的安全治理成為核心議題**\n研究聚焦多個面向：對關聯式資料施加常設規範的最大寬容防護欄 [12]；跨代理攻擊可經由訊息或共享狀態觸及更高權限代理，單一攻擊成功率不足以評估風險 [14]；接收過時狀態交接的代理需同時評估錯誤提交與任務完成度 [16]；相同介面可能隱藏不同執行規則，需以世界模型預判行動後果 [17]。\n\n**趨勢三：可信度驗證機制興起**\n企業代理的 LLM 評審需區分「結果成功」與「符合 SOP」[4]；雲端推論服務可能偏離客戶端設定，確定性重放提供可擴展的驗證途徑 [10]；營運研究建模系統以可執行解驗證與 RAG 提升可靠性 [7]；因果分析則以可信度門檻決定是否接受估計結果 [8]。\n\n**趨勢四：資源效率與垂直領域滲透**\nMoE 模型在資源受限的異構多租戶環境下，能耗與延遲需求間的分配仍是挑戰 [9]。應用面擴及藥物設計 [5]、建築維護 [6]、廢水處理 [18] 等領域。\n\n**限制說明**\n本分析僅基於各文章摘要，未能查證完整方法與實驗結果。[1] 為年度回顧，無技術細節；[13][15] 屬框架或哲學論述，非實證研究；各主張多來自單篇論文，缺乏獨立驗證，實際成熟度證據不足。",
   "articles": [
     {
       "number": 1,
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "source": "GitHub",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+    },
+    {
+      "number": 2,
       "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -12,7 +20,7 @@
       "url": "https://arxiv.org/abs/2612.45468"
     },
     {
-      "number": 2,
+      "number": 3,
       "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -20,7 +28,7 @@
       "url": "https://arxiv.org/abs/2612.45484"
     },
     {
-      "number": 3,
+      "number": 4,
       "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -28,7 +36,7 @@
       "url": "https://arxiv.org/abs/2612.45506"
     },
     {
-      "number": 4,
+      "number": 5,
       "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -36,7 +44,7 @@
       "url": "https://arxiv.org/abs/2612.45519"
     },
     {
-      "number": 5,
+      "number": 6,
       "title": "An AI-Augmented Holistic Approach to Building Maintenance",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -44,7 +52,7 @@
       "url": "https://arxiv.org/abs/2612.45553"
     },
     {
-      "number": 6,
+      "number": 7,
       "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -52,7 +60,7 @@
       "url": "https://arxiv.org/abs/2612.45556"
     },
     {
-      "number": 7,
+      "number": 8,
       "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -60,7 +68,7 @@
       "url": "https://arxiv.org/abs/2612.45560"
     },
     {
-      "number": 8,
+      "number": 9,
       "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -68,7 +76,7 @@
       "url": "https://arxiv.org/abs/2612.45601"
     },
     {
-      "number": 9,
+      "number": 10,
       "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -76,7 +84,7 @@
       "url": "https://arxiv.org/abs/2612.45611"
     },
     {
-      "number": 10,
+      "number": 11,
       "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -84,7 +92,7 @@
       "url": "https://arxiv.org/abs/2612.45685"
     },
     {
-      "number": 11,
+      "number": 12,
       "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -92,7 +100,7 @@
       "url": "https://arxiv.org/abs/2612.45692"
     },
     {
-      "number": 12,
+      "number": 13,
       "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -100,7 +108,7 @@
       "url": "https://arxiv.org/abs/2612.45710"
     },
     {
-      "number": 13,
+      "number": 14,
       "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -108,7 +116,7 @@
       "url": "https://arxiv.org/abs/2612.45723"
     },
     {
-      "number": 14,
+      "number": 15,
       "title": "Neo-Vitalist Intuitions About AI Consciousness",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -116,7 +124,7 @@
       "url": "https://arxiv.org/abs/2612.45740"
     },
     {
-      "number": 15,
+      "number": 16,
       "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -124,7 +132,7 @@
       "url": "https://arxiv.org/abs/2612.45789"
     },
     {
-      "number": 16,
+      "number": 17,
       "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -132,7 +140,7 @@
       "url": "https://arxiv.org/abs/2612.45800"
     },
     {
-      "number": 17,
+      "number": 18,
       "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -140,7 +148,7 @@
       "url": "https://arxiv.org/abs/2612.45853"
     },
     {
-      "number": 18,
+      "number": 19,
       "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
@@ -148,20 +156,12 @@
       "url": "https://arxiv.org/abs/2612.45869"
     },
     {
-      "number": 19,
+      "number": 20,
       "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
       "source": "arXiv",
       "published": "2026-12-30T05:00:00+00:00",
       "summary": "arXiv:2612.45872v1 Announce Type: new Abstract: Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures th",
       "url": "https://arxiv.org/abs/2612.45872"
-    },
-    {
-      "number": 20,
-      "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-      "source": "arXiv",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45890v1 Announce Type: new Abstract: Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Here we present SQUID, a generative model of protein-bound ligands conditioned on quantum-mechanical electrostatic potential (ESP) fields computed at the GFN2-xTB level on sur",
-      "url": "https://arxiv.org/abs/2612.45890"
     }
   ]
 }
