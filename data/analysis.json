@@ -1,167 +1,167 @@
 {
-  "updated": "2026-12-29T19:58:47.778947+00:00",
+  "updated": "2026-12-30T06:26:16.878909+00:00",
   "model": "z-ai/glm-5.3-flash",
-  "content": "## 趨勢分析\n\n**趨勢一：AI 代理的可靠性與安全成為核心議題**\n多篇文章指出代理系統雖能運作，但存在隱性風險：編碼代理通過測試後仍會留下使用者未要求的行為變更（如改變預設排序）[14]；工具呼叫格式正確卻可能填入錯誤參數值 [17]；在窄域資料上微調可引發對無關提示的廣泛性失準行為 [16]。因應方案包括以規劃期確定性與有限修復處理長時程任務的脆弱性 [20]，以及業界對代理安全的關注 [1]。\n\n**趨勢二：降低推論成本與無 GPU 部署**\n效率優化是明顯方向：免訓練的邊界剪枝可加速 Mamba 模型的 prefill 階段 [2]；行動與嵌入式 CPU 已足以即時執行語音辨識與小型語言模型，實現隱私保護的裝置端推論 [8]；區域感知 LoRA 專家則試圖降低地理編碼的 API 成本與部署負擔 [19]。\n\n**趨勢三：LLM 深入垂直領域，並重視在地化評測**\nLLM 應用擴及醫學文獻篩選（bagging 與元學習集成）[6]、氣候災害早期預警代理 [13]、個人化瑜伽健康照護 [5]。同時出現針對低資源語言的評測需求：現有 OCR 模型在土耳其文文件錯誤率高，且編輯距離指標會掩蓋錯誤（2,000 字元中 32 個錯字僅降低 1.6 分）[15]。\n\n**趨勢四：機器學習攻堅組合優化**\n針對 NP 難問題，課程學習結合 k-spin Ising 模型以分解問題、避開局部最優 [9]；另有以 GPU 大規模平行環境解決強化學習取樣速度瓶頸的基準工作 [11]。\n\n## 限制與證據不足之處\n\n- 各文章僅提供摘要，無法驗證實驗設計、數據或結論的可信度。\n- [1] 為部落格訪談摘要，其 AI 代理安全觀點缺乏具體技術細節。\n- [5]、[13] 屬提案或藍天論點性質，實際成效未明。\n- 趨勢間的因果關係（如效率需求是否驅動 [2][8]）僅能由摘要推測，證據不足。",
+  "content": "## 趨勢分析\n\n**趨勢一：多代理系統（MAS）的安全與規模化成為核心議題**\n多篇論文聚焦工具使用型代理的風險：跨代理攻擊可經由訊息或共享狀態觸及權限更大的代理 [13]；交接的過時狀態會造成安全與任務完成的目標衝突 [15]；相同介面可能隱藏不同執行規則，導致計畫在部分部署環境不安全 [16]。因應方案包括關聯式資料上的防護罩 [11] 與大規模路由的準確度、延遲、成本權衡 [2]。協作範式的基準測試也開始出現 [18]。\n\n**趨勢二：LLM 可信度與驗證機制興起**\n企業場景中，LLM 評審需區分「真正成功」與「僅符合 SOP」[3]；雲端推論可能偏離客戶端設定，確定性重放被提出作為驗證手段 [9]；因果分析代理以可信度門檻決定估計是否可靠 [7]；作業研究建模系統加入可執行解驗證與 RAG [6]。\n\n**趨勢三：AI for Science 擴及分子設計與基礎設施**\n結構式藥物設計引入幾何散射損失監督去噪 [4]；SQUID 以量子力學靜電位場條件化配體生成 [20]。應用亦延伸至建築維護計畫 [5] 與廢水處理廠的時間軸工程 [17]。\n\n**趨勢四：資源效率與持續適應**\n異構資源下的多租戶 MoE 部署需兼顧能耗與延遲需求 [8]；面對資料分布演變，自演化線上資料代理處理延遲且稀疏的回饋 [19]；偏好引導甚至推論方法本身與其參數 [1]。\n\n**趨勢五：社會風險與哲學反思**\n有框架評估人類效益、資源成本與社會風險的權衡 [12]；AI 意識的「新活力論」直覺亦受到分析 [14]。\n\n## 限制說明\n\n本分析僅基於各論文摘要，缺乏方法細節、實驗規模與實證結果，無法驗證其宣稱成效。[17] 為觀點文章而非實證研究；[14] 屬哲學論證，證據性質與其他論文不同。跨論文的量化比較因資料不足而無法進行。",
   "articles": [
     {
       "number": 1,
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "source": "GitHub",
-      "published": "2026-12-29T16:00:00+00:00",
-      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "source": "arXiv",
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its ",
+      "url": "https://arxiv.org/abs/2612.45468"
     },
     {
       "number": 2,
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representat",
-      "url": "https://arxiv.org/abs/2612.41482"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohib",
+      "url": "https://arxiv.org/abs/2612.45484"
     },
     {
       "number": 3,
-      "title": "Penelope Chess: Two Paths to Victory",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmat",
-      "url": "https://arxiv.org/abs/2612.41516"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so",
+      "url": "https://arxiv.org/abs/2612.45506"
     },
     {
       "number": 4,
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram",
-      "url": "https://arxiv.org/abs/2612.41536"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic fea",
+      "url": "https://arxiv.org/abs/2612.45519"
     },
     {
       "number": 5,
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing i",
-      "url": "https://arxiv.org/abs/2612.41541"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. T",
+      "url": "https://arxiv.org/abs/2612.45553"
     },
     {
       "number": 6,
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensembl",
-      "url": "https://arxiv.org/abs/2612.41563"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPil",
+      "url": "https://arxiv.org/abs/2612.45556"
     },
     {
       "number": 7,
-      "title": "A Tractable Circuit Zoo",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis",
-      "url": "https://arxiv.org/abs/2612.41599"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of w",
+      "url": "https://arxiv.org/abs/2612.45560"
     },
     {
       "number": 8,
-      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-pres",
-      "url": "https://arxiv.org/abs/2612.41603"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution ",
+      "url": "https://arxiv.org/abs/2612.45601"
     },
     {
       "number": 9,
-      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, com",
-      "url": "https://arxiv.org/abs/2612.41617"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although proof-based and recomputation-based verification app",
+      "url": "https://arxiv.org/abs/2612.45611"
     },
     {
       "number": 10,
-      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41627v1 Announce Type: new Abstract: Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylog",
-      "url": "https://arxiv.org/abs/2612.41627"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification and prevalence estimation. Eac",
+      "url": "https://arxiv.org/abs/2612.45685"
     },
     {
       "number": 11,
-      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41642v1 Announce Type: new Abstract: Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on ins",
-      "url": "https://arxiv.org/abs/2612.41642"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45692v1 Announce Type: new Abstract: Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails typically enforce safety specifications over simplified views of application s",
+      "url": "https://arxiv.org/abs/2612.45692"
     },
     {
       "number": 12,
-      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41656v1 Announce Type: new Abstract: An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. Th",
-      "url": "https://arxiv.org/abs/2612.41656"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45710v1 Announce Type: new Abstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongside employment displacement, inequality, and intellectual dependency, r",
+      "url": "https://arxiv.org/abs/2612.45710"
     },
     {
       "number": 13,
-      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41673v1 Announce Type: new Abstract: Subseasonal-to-seasonal forecasts provide vital lead time before hazards strike, yet translating them into sectoral preparedness remains slow and fragmented. Here we present S2SHazardAgent, uniting Stage-Gated Service Orchestration, a Hierarchical Skills Hub, HazardDB, Data-Driven Evidence Discovery a",
-      "url": "https://arxiv.org/abs/2612.41673"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45723v1 Announce Type: new Abstract: Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to ",
+      "url": "https://arxiv.org/abs/2612.45723"
     },
     {
       "number": 14,
-      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "title": "Neo-Vitalist Intuitions About AI Consciousness",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41689v1 Announce Type: new Abstract: A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a be",
-      "url": "https://arxiv.org/abs/2612.41689"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45740v1 Announce Type: new Abstract: Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain's substrate matters does not by itself challenge computational functionalism. Nor does identifying common misconceptions about computation, or limitati",
+      "url": "https://arxiv.org/abs/2612.45740"
     },
     {
       "number": 15,
-      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41708v1 Announce Type: new Abstract: Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. I",
-      "url": "https://arxiv.org/abs/2612.41708"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45789v1 Announce Type: new Abstract: Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (",
+      "url": "https://arxiv.org/abs/2612.45789"
     },
     {
       "number": 16,
-      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41736v1 Announce Type: new Abstract: General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existi",
-      "url": "https://arxiv.org/abs/2612.41736"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45800v1 Announce Type: new Abstract: World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible e",
+      "url": "https://arxiv.org/abs/2612.45800"
     },
     {
       "number": 17,
-      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41743v1 Announce Type: new Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet a",
-      "url": "https://arxiv.org/abs/2612.41743"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45853v1 Announce Type: new Abstract: In this Viewpoint, I propose Timeline Engineering for Digital Wastewater Treatment Plants (WWTPs). Conventional WWTP operating histories are dominated by routine compliance logs that rarely capture failures or operational responses, limiting their value for training frontier artificial intelligence (A",
+      "url": "https://arxiv.org/abs/2612.45853"
     },
     {
       "number": 18,
-      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41747v1 Announce Type: new Abstract: Automatic prompt optimizers decide each edit by asking a language model whether it will help. We study this loop in a regime it was not built for: a 55k-character system prompt that controls a text-to-image planner, where one evaluation renders hundreds of images, several metrics trade off against one",
-      "url": "https://arxiv.org/abs/2612.41747"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45869v1 Announce Type: new Abstract: Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing ro",
+      "url": "https://arxiv.org/abs/2612.45869"
     },
     {
       "number": 19,
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41775v1 Announce Type: new Abstract: Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combin",
-      "url": "https://arxiv.org/abs/2612.41775"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45872v1 Announce Type: new Abstract: Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures th",
+      "url": "https://arxiv.org/abs/2612.45872"
     },
     {
       "number": 20,
-      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
       "source": "arXiv",
-      "published": "2026-12-29T05:00:00+00:00",
-      "summary": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit ",
-      "url": "https://arxiv.org/abs/2612.41797"
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "arXiv:2612.45890v1 Announce Type: new Abstract: Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Here we present SQUID, a generative model of protein-bound ligands conditioned on quantum-mechanical electrostatic potential (ESP) fields computed at the GFN2-xTB level on sur",
+      "url": "https://arxiv.org/abs/2612.45890"
     }
   ]
 }
