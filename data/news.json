@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:20:52.770372+00:00",
+  "updated": "2026-12-31T19:50:39.761212+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -244,6 +244,13 @@
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "published": "2026-12-30T16:00:00+00:00",
       "source": "GitHub"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "published": "2026-12-30T00:00:00+00:00",
+      "source": "Hugging Face"
     },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -817,13 +824,6 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "summary": "",
       "published": "2026-11-30T11:16:32+00:00",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "summary": "",
-      "published": "2026-11-28T00:00:00+00:00",
       "source": "Hugging Face"
     },
     {
