@@ -163,5 +163,6 @@
       "summary": "arXiv:2612.45872v1 Announce Type: new Abstract: Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures th",
       "url": "https://arxiv.org/abs/2612.45872"
     }
-  ]
+  ],
+  "warning": "本次 NVIDIA NIM 分析失敗；若有顯示舊分析，請留意分析時間。"
 }
