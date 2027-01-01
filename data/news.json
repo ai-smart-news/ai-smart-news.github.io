@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:54:12.951157+00:00",
+  "updated": "2027-01-01T19:51:59.636615+00:00",
   "sources": [
     {
       "name": "GitHub",
@@ -239,18 +239,18 @@
       "source": "arXiv"
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "",
+      "published": "2026-12-31T00:00:00+00:00",
+      "source": "Hugging Face"
+    },
+    {
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "published": "2026-12-30T16:00:00+00:00",
       "source": "GitHub"
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "",
-      "published": "2026-12-30T00:00:00+00:00",
-      "source": "Hugging Face"
     },
     {
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
